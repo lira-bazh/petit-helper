@@ -1,27 +1,5 @@
 {
   "schemaVersion": 3,
-  "notes": [
-    "Структура основана на recipe-site-architecture.md. recipes и ingredients подготовлены для последующего переноса в отдельные коллекции.",
-    "Локальные строковые id, ingredientId и effectId не являются MongoDB ObjectId: при импорте нужно сопоставить идентификаторы. createdAt и updatedAt следует установить при импорте.",
-    "Повторяющиеся требования с одинаковым качеством объединены через quantity. Один заполненный столбец ингредиента означает одну единицу.",
-    "normal означает отсутствие отдельного требования к качеству в исходной ячейке. gold добавлен для явно указанного золотого качества.",
-    "null в power или effect.level означает отсутствие подтверждённого значения. Эффекты всех блюд проверены по игровым записям cooking; effect: null означает отсутствие усиления в этой версии клиента.",
-    "Состав обычных и особых блюд уточнён по подтверждённым слотам ингредиентов из игровых ресурсов; прежние непроверенные требования заменены.",
-    "Категория meat-or-fish-or-seafood с anyOf сохраняет выбор одного из трёх типов, а не требование всех трёх одновременно.",
-    "Членство конкретных ингредиентов в категориях не задано в таблице: массивы ingredients.categories оставлены пустыми до проверки.",
-    "Бамбук и побег бамбука сохранены отдельно, поскольку в источнике используются разные названия.",
-    "Названия рецептов, ингредиентов, категорий и эффектов локализованы в объектах с ключами ru, en, fr, es, de, it, pt, как в flowers.json. Исходные русские названия сохранены; переводы блюд и доступных игровых терминов взяты из ресурсов live_0.95. Общие категории переведены отдельно; уровень эффекта хранится в level, без дублирования в названии.",
-    "ID рецептов сформированы из английских названий в формате kebab-case. Поле image содержит один общий для всех языков путь к WebP-иконке; имя файла совпадает с ID рецепта.",
-    "Общий список effects содержит ID и локализованные названия эффектов. В recipes.effect хранится ссылка effectId и индивидуальный level; null сохранён для рецептов без указанного эффекта.",
-    "База дополнена по all-recipes.json и missing-recipes.json: GenerateAssets/ed.obb, live_0.95, revision 1217551. kind различает standard и secret; состав хранится в recipes.ingredients.",
-    "Порции на компанию (share) исключены из базы. Названия оставшихся блюд проверены на дубликаты по ru и en без учёта регистра, пробелов и пунктуации; ё и е считаются одинаковыми.",
-    "У новых рецептов и справочных записей доступны только исходные ru и en; существующие переводы сохранены. image: null означает отсутствие проверенной иконки. Сила и эффекты блюд дополнены по игровым таблицам.",
-    "Категории plant-ingredient и animal-ingredient сохраняют общие игровые теги без предположений об их составе. Категории с anyOf означают выбор одного варианта.",
-    "Иконки блюд извлечены из оригинальных Texture2D игровых ресурсов live_0.95, revision 1217551, по путям таблицы предметов и сохранены в WebP без потерь, с прозрачностью.",
-    "Неизвестная сила (power) для 43 блюд дополнена из GenerateAssets/ed.obb, live_0.95, revision 1217551: поле 4 записи cooking (корневая таблица 122) указывает ID готового блюда в таблице предметов (корневая таблица 325), поле 8 которой содержит силу. При проверке 74 из 75 ранее заполненных значений совпали; прежние значения сохранены, включая fruity-rice-cake-trio (в базе 110, в клиенте 100).",
-    "Эффекты проверены для всех 118 блюд по GenerateAssets/ed.obb, live_0.95, revision 1217551: поле 6 cooking (корневая таблица 122) содержит ID усиления, сопоставленный с корневой таблицей 70 и её локализованным названием с уровнем I–III. Добавлены пропущенные эффекты; у shrimp-and-fish-tempura указан уровень I, у dreamy-ruby-and-emerald-fish-feast исправлен уровень II на III. Для остальных блюд без ID усиления effect оставлен null.",
-    "У taffean-fruit-blend image оставлен null: записи предмета 2010119 и рецепта 2110119 в live_0.95 ссылаются на иконку фруктово-овощного сока 2010103_GameplayEntity_Cook_qingshuguozhi_b. Она исключена как неподходящая для фруктового боула; отдельное изображение не подтверждено."
-  ],
   "categories": [
     {
       "id": "fruit",
@@ -688,6 +666,34 @@
       },
       "slug": "passion-fruit",
       "categories": []
+    },
+    {
+      "id": "meat",
+      "name": {
+        "ru": "Мясо",
+        "en": "Meat",
+        "fr": "Viande",
+        "es": "Carne",
+        "de": "Fleisch",
+        "it": "Carne",
+        "pt": "Carne"
+      },
+      "slug": "meat",
+      "categories": []
+    },
+    {
+      "id": "dragon-fruit",
+      "name": {
+        "ru": "Питахайя",
+        "en": "Dragon Fruit",
+        "fr": "Pitaya",
+        "es": "Fruta del dragón",
+        "de": "Drachenfrucht",
+        "it": "Frutto del drago",
+        "pt": "Pitaia"
+      },
+      "slug": "dragon-fruit",
+      "categories": []
     }
   ],
   "effects": [
@@ -749,6 +755,18 @@
         "de": "Gekonntes Angeln",
         "it": "Forza del pescatore",
         "pt": "Força de Pesca"
+      }
+    },
+    {
+      "id": "spreading-joy",
+      "name": {
+        "ru": "Радость в подарок",
+        "en": "Spreading Joy",
+        "fr": "Répandre la joie",
+        "es": "Transmisión de alegría",
+        "de": "Geteilte Freude",
+        "it": "Ambasciatore di gioia",
+        "pt": "Transmissão de Alegria"
       }
     }
   ],
@@ -4621,6 +4639,1365 @@
         }
       ],
       "kind": "standard"
+    },
+    {
+      "id": "pineapple-risotto",
+      "name": {
+        "ru": "Жареный рис с ананасом",
+        "en": "Pineapple Risotto",
+        "fr": "Risotto à l'ananas",
+        "es": "Risotto con piña",
+        "de": "Ananas-Risotto",
+        "it": "Risotto all'ananas",
+        "pt": "Arroz de Abacaxi Frito"
+      },
+      "image": "/images/recipes/pineapple-risotto.webp",
+      "power": 60,
+      "effect": {
+        "effectId": "quick-tilling",
+        "level": 1
+      },
+      "ingredients": [
+        {
+          "type": "ingredient",
+          "ingredientId": "pineapple",
+          "quantity": 1,
+          "quality": "purple"
+        },
+        {
+          "type": "category",
+          "category": "grain",
+          "quantity": 1,
+          "quality": "normal"
+        }
+      ],
+      "kind": "standard"
+    },
+    {
+      "id": "golden-jade-salad",
+      "name": {
+        "ru": "Полезный салат с огурцом и авокадо",
+        "en": "Golden Jade Salad",
+        "fr": "Salade saine or et jade",
+        "es": "Ensalada saludable de jade dorado",
+        "de": "Gesunder Goldsalat",
+        "it": "Insalata sana di giada dorata",
+        "pt": "Salada Saudável de Milho"
+      },
+      "image": "/images/recipes/golden-jade-salad.webp",
+      "power": 80,
+      "effect": {
+        "effectId": "power-spread",
+        "level": 1
+      },
+      "ingredients": [
+        {
+          "type": "ingredient",
+          "ingredientId": "tomato",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "cucumber",
+          "quantity": 1,
+          "quality": "purple"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "cabbage",
+          "quantity": 1,
+          "quality": "normal"
+        }
+      ],
+      "kind": "standard"
+    },
+    {
+      "id": "pitaya-berry-bowl",
+      "name": {
+        "ru": "Ягодный боул",
+        "en": "Pitaya Berry Bowl",
+        "fr": "Bol de baies mélangées",
+        "es": "Cuenco mixto de bayas",
+        "de": "Bunte Beerenmischung",
+        "it": "Ciotola di frutti di bosco misti",
+        "pt": "Tigela de Frutas Vermelhas Misturadas"
+      },
+      "image": "/images/recipes/pitaya-berry-bowl.webp",
+      "power": 50,
+      "effect": {
+        "effectId": "spreading-joy",
+        "level": 1
+      },
+      "ingredients": [
+        {
+          "type": "ingredient",
+          "ingredientId": "dragon-fruit",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "blueberry",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "milk",
+          "quantity": 1,
+          "quality": "normal"
+        }
+      ],
+      "kind": "standard"
+    },
+    {
+      "id": "dreamy-urchin-jungle-feast",
+      "name": {
+        "ru": "Сказочное ассорти морских ежей",
+        "en": "Dreamy Urchin Jungle Feast",
+        "fr": "Festin de la jungle aux oursins onirique",
+        "es": "Banquete selvático con erizo de mar de ensueño",
+        "de": "Traumhaftes Seeigel-Dschungelfestmahl",
+        "it": "Banchetto selvatico di ricci di mare da sogno",
+        "pt": "Banquete Fantástico da Selva de Ouriços-do-Mar"
+      },
+      "image": "/images/recipes/dreamy-urchin-jungle-feast.webp",
+      "power": 150,
+      "effect": {
+        "effectId": "lightfoot",
+        "level": 2
+      },
+      "ingredients": [
+        {
+          "type": "category",
+          "category": "vegetable",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "category",
+          "category": "fruit",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "potato",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "sea-urchin",
+          "quantity": 1,
+          "quality": "gold"
+        }
+      ],
+      "kind": "standard"
+    },
+    {
+      "id": "dreamy-carrot-borscht",
+      "name": {
+        "ru": "Сказочный морковный крем-суп",
+        "en": "Dreamy Carrot Borscht",
+        "fr": "Velouté de carottes onirique",
+        "es": "Crema de zanahoria de ensueño",
+        "de": "Traumhafte Möhrencremesuppe",
+        "it": "Vellutata di carote da sogno",
+        "pt": "Sopa Cremosa de Cenoura dos Sonhos"
+      },
+      "image": "/images/recipes/dreamy-carrot-borscht.webp",
+      "power": 170,
+      "effect": {
+        "effectId": "quick-tilling",
+        "level": 3
+      },
+      "ingredients": [
+        {
+          "type": "ingredient",
+          "ingredientId": "potato",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "tomato",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "meat",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "carrot",
+          "quantity": 1,
+          "quality": "gold"
+        }
+      ],
+      "kind": "standard"
+    },
+    {
+      "id": "dreamy-eggplant-meatball-feast",
+      "name": {
+        "ru": "Сказочные баклажаны с фрикадельками",
+        "en": "Dreamy Eggplant Meatball Feast",
+        "fr": "Festin de boulettes de poisson aux aubergines onirique",
+        "es": "Banquete con albóndigas y berenjena de ensueño",
+        "de": "Traumhaftes Auberginen-Bällchen-Festmahl",
+        "it": "Polpette di melanzane da sogno",
+        "pt": "Banquete Onírico de Bolinhos de Berinjela"
+      },
+      "image": "/images/recipes/dreamy-eggplant-meatball-feast.webp",
+      "power": 170,
+      "effect": {
+        "effectId": "mighty-strike",
+        "level": 3
+      },
+      "ingredients": [
+        {
+          "type": "ingredient",
+          "ingredientId": "meat",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "mushroom",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "bamboo-shoot",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "eggplant",
+          "quantity": 1,
+          "quality": "gold"
+        }
+      ],
+      "kind": "standard"
+    },
+    {
+      "id": "dreamy-cabbage-spring-rolls",
+      "name": {
+        "ru": "Сказочный спринг-ролл с капустой",
+        "en": "Dreamy Cabbage Spring Rolls",
+        "fr": "Rouleau de printemps au chou onirique",
+        "es": "Rollitos primavera con col de ensueño",
+        "de": "Traumhafte Kohl-Frühlingsrollen",
+        "it": "Involtini primavera da sogno",
+        "pt": "Rolinhos Primavera de Repolho dos Sonhos"
+      },
+      "image": "/images/recipes/dreamy-cabbage-spring-rolls.webp",
+      "power": 160,
+      "effect": {
+        "effectId": "anglers-strength",
+        "level": 3
+      },
+      "ingredients": [
+        {
+          "type": "ingredient",
+          "ingredientId": "meat",
+          "quantity": 2,
+          "quality": "normal"
+        },
+        {
+          "type": "category",
+          "category": "vegetable",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "cabbage",
+          "quantity": 1,
+          "quality": "gold"
+        }
+      ],
+      "kind": "standard"
+    },
+    {
+      "id": "dreamy-volcano-seafood-rice",
+      "name": {
+        "ru": "Сказочный рис с чили и морепродуктами",
+        "en": "Dreamy Volcano Seafood Rice",
+        "fr": "Riz sauté épicé onirique",
+        "es": "Arroz salteado con marisco picante de ensueño",
+        "de": "Traumhafter feurig-scharfer Bratreis",
+        "it": "Riso piccante da sogno",
+        "pt": "Arroz Flambado Picante dos Sonhos"
+      },
+      "image": "/images/recipes/dreamy-volcano-seafood-rice.webp",
+      "power": 190,
+      "effect": {
+        "effectId": "power-spread",
+        "level": 3
+      },
+      "ingredients": [
+        {
+          "type": "category",
+          "category": "seafood",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "category",
+          "category": "vegetable",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "rice",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "chili-pepper",
+          "quantity": 1,
+          "quality": "gold"
+        }
+      ],
+      "kind": "standard"
+    },
+    {
+      "id": "dreamy-all-in-one-taco",
+      "name": {
+        "ru": "Сказочный тако Всё-в-одном",
+        "en": "Dreamy All-in-One Taco",
+        "fr": "Taco suprême onirique",
+        "es": "Taco familiar de ensueño",
+        "de": "Traumhafter Familien-Taco",
+        "it": "Taco assortito da sogno",
+        "pt": "Taco Família dos Sonhos"
+      },
+      "image": "/images/recipes/dreamy-all-in-one-taco.webp",
+      "power": 180,
+      "effect": {
+        "effectId": "lightfoot",
+        "level": 3
+      },
+      "ingredients": [
+        {
+          "type": "ingredient",
+          "ingredientId": "shrimp",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "meat",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "category",
+          "category": "vegetable",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "corn",
+          "quantity": 1,
+          "quality": "gold"
+        }
+      ],
+      "kind": "standard"
+    },
+    {
+      "id": "dreamy-light-salad",
+      "name": {
+        "ru": "Сказочный освежающий салат",
+        "en": "Dreamy Light Salad",
+        "fr": "Salade relaxante onirique",
+        "es": "Ensalada ligera de ensueño",
+        "de": "Traumhafter Entspannungssalat",
+        "it": "Insalata rigenerante da sogno",
+        "pt": "Salada Relaxante dos Sonhos"
+      },
+      "image": "/images/recipes/dreamy-light-salad.webp",
+      "power": 180,
+      "effect": {
+        "effectId": "power-spread",
+        "level": 3
+      },
+      "ingredients": [
+        {
+          "type": "ingredient",
+          "ingredientId": "chili-pepper",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "shrimp",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "egg",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "cucumber",
+          "quantity": 1,
+          "quality": "gold"
+        }
+      ],
+      "kind": "standard"
+    },
+    {
+      "id": "dreamy-chili-garlic-crab-pot",
+      "name": {
+        "ru": "Сказочное острое крабовое рагу с чесноком",
+        "en": "Dreamy Chili-Garlic Crab Pot",
+        "fr": "Marmite de chair de crabe à l'ail épicé onirique",
+        "es": "Cazuela de cangrejo al ajillo picante de ensueño",
+        "de": "Traumhafter scharfer Krabben-Eintopf mit Knoblauch",
+        "it": "Stufato di granchio all'aglio piccante da sogno",
+        "pt": "Caçarola de Caranguejo com Alho e Pimenta dos Sonhos"
+      },
+      "image": "/images/recipes/dreamy-chili-garlic-crab-pot.webp",
+      "power": 190,
+      "effect": {
+        "effectId": "lightfoot",
+        "level": 3
+      },
+      "ingredients": [
+        {
+          "type": "ingredient",
+          "ingredientId": "garlic",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "chili-pepper",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "meat",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "crab",
+          "quantity": 1,
+          "quality": "gold"
+        }
+      ],
+      "kind": "standard"
+    },
+    {
+      "id": "chakalaka-clam-chowder",
+      "name": {
+        "ru": "Суп-чаудер из морепродуктов",
+        "en": "Chakalaka Clam Chowder",
+        "fr": "Soupe de palourde chaka",
+        "es": "Sopa de almejas chakalaka",
+        "de": "Chaka-Muschelsuppe",
+        "it": "Zuppa di Chacabe",
+        "pt": "Sopa Chakabei"
+      },
+      "image": "/images/recipes/chakalaka-clam-chowder.webp",
+      "power": 80,
+      "effect": {
+        "effectId": "quick-tilling",
+        "level": 1
+      },
+      "ingredients": [
+        {
+          "type": "ingredient",
+          "ingredientId": "chili-pepper",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "category",
+          "category": "vegetable",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "shellfish",
+          "quantity": 1,
+          "quality": "purple"
+        }
+      ],
+      "kind": "standard"
+    },
+    {
+      "id": "steamed-eggs-with-meat-patty",
+      "name": {
+        "ru": "Паровой омлет с котлеткой",
+        "en": "Steamed Eggs with Meat Patty",
+        "fr": "Porc haché et œufs à la vapeur",
+        "es": "Huevo al vapor con carne picada",
+        "de": "Fleischpastete mit gedämpftem Ei",
+        "it": "Uova al vapore con macinato di carne",
+        "pt": "Carne Moída no Vapor com Ovo"
+      },
+      "image": "/images/recipes/steamed-eggs-with-meat-patty.webp",
+      "power": 35,
+      "effect": null,
+      "ingredients": [
+        {
+          "type": "ingredient",
+          "ingredientId": "meat",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "egg",
+          "quantity": 1,
+          "quality": "normal"
+        }
+      ],
+      "kind": "standard"
+    },
+    {
+      "id": "spicy-salsa-wrap",
+      "name": {
+        "ru": "Острый ролл с сальсой",
+        "en": "Spicy Salsa Wrap",
+        "fr": "Burrito à la sauce salsa épicée",
+        "es": "Burrito picante con salsa",
+        "de": "Scharfe Salsa-Rolle",
+        "it": "Wrap piccante con salsa Sani",
+        "pt": "Burrito de Salsa Picante da Sani"
+      },
+      "image": "/images/recipes/spicy-salsa-wrap.webp",
+      "power": 70,
+      "effect": {
+        "effectId": "power-spread",
+        "level": 1
+      },
+      "ingredients": [
+        {
+          "type": "ingredient",
+          "ingredientId": "chili-pepper",
+          "quantity": 1,
+          "quality": "purple"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "meat",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "category",
+          "category": "grain",
+          "quantity": 1,
+          "quality": "normal"
+        }
+      ],
+      "kind": "standard"
+    },
+    {
+      "id": "mount-veggie-mash",
+      "name": {
+        "ru": "Картофельное пюре с горными овощами",
+        "en": "Mount Veggie Mash",
+        "fr": "Montagne de purée de légumes",
+        "es": "Montaña de verduras con puré de patatas",
+        "de": "Gemüse-Kartoffelbrei",
+        "it": "Purè con montagna di verdure",
+        "pt": "Purê de Batata com Legumes da Montanha"
+      },
+      "image": "/images/recipes/mount-veggie-mash.webp",
+      "power": 60,
+      "effect": null,
+      "ingredients": [
+        {
+          "type": "ingredient",
+          "ingredientId": "potato",
+          "quantity": 1,
+          "quality": "purple"
+        },
+        {
+          "type": "category",
+          "category": "vegetable",
+          "quantity": 1,
+          "quality": "normal"
+        }
+      ],
+      "kind": "standard"
+    },
+    {
+      "id": "foragers-salad",
+      "name": {
+        "ru": "Эко-салат",
+        "en": "Forager's Salad",
+        "fr": "Salade de la nature",
+        "es": "Ensalada natural",
+        "de": "Natursalat",
+        "it": "Insalata naturale",
+        "pt": "Salada Natural"
+      },
+      "image": "/images/recipes/foragers-salad.webp",
+      "power": 35,
+      "effect": null,
+      "ingredients": [
+        {
+          "type": "category",
+          "category": "fruit-or-flower",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "mushroom",
+          "quantity": 1,
+          "quality": "normal"
+        }
+      ],
+      "kind": "standard"
+    },
+    {
+      "id": "mille-feuille-cabbage-pot",
+      "name": {
+        "ru": "Бездонный котелок согревающей капустной похлёбки",
+        "en": "Mille-Feuille Cabbage Pot",
+        "fr": "Marmite de mille-feuille de chou",
+        "es": "Olla infinita de sopa caliente de repollo",
+        "de": "Unendliche wärmende Kohlsuppe",
+        "it": "Hotpot al cavolo a volontà",
+        "pt": "Panela de Sopa Quentinha de Repolho Infinito"
+      },
+      "image": "/images/recipes/mille-feuille-cabbage-pot.webp",
+      "power": 60,
+      "effect": {
+        "effectId": "quick-tilling",
+        "level": 1
+      },
+      "ingredients": [
+        {
+          "type": "ingredient",
+          "ingredientId": "cabbage",
+          "quantity": 1,
+          "quality": "purple"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "meat",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "garlic",
+          "quantity": 1,
+          "quality": "normal"
+        }
+      ],
+      "kind": "standard"
+    },
+    {
+      "id": "fruity-seafood-laksa",
+      "name": {
+        "ru": "Лакса с морепродуктами и свежими фруктами",
+        "en": "Fruity Seafood Laksa",
+        "fr": "Laksa de fruits de mer aux fruits frais",
+        "es": "Laksa de mariscos con fruta fresca",
+        "de": "Früchte-Laksa mit Meeresfrüchten",
+        "it": "Laksa di mare fruttata",
+        "pt": "Frutos do Mar à Laksa com Frutas Frescas"
+      },
+      "image": "/images/recipes/fruity-seafood-laksa.webp",
+      "power": 45,
+      "effect": null,
+      "ingredients": [
+        {
+          "type": "category",
+          "category": "fruit",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "category",
+          "category": "seafood",
+          "quantity": 1,
+          "quality": "normal"
+        }
+      ],
+      "kind": "standard"
+    },
+    {
+      "id": "hexian-fruit-blend",
+      "name": {
+        "ru": "Фруктовый боул Хэся",
+        "en": "Hexian Fruit Blend",
+        "fr": "Mélange fruité de Hexia",
+        "es": "Mezcla de frutas de Hexia",
+        "de": "Hexia-Obstbecher",
+        "it": "Miscela di frutti di Hexia",
+        "pt": "Copo de Frutas de Hexia"
+      },
+      "image": "/images/recipes/hexian-fruit-blend.webp",
+      "power": 40,
+      "effect": null,
+      "ingredients": [
+        {
+          "type": "ingredient",
+          "ingredientId": "apple",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "plum",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "melon",
+          "quantity": 1,
+          "quality": "normal"
+        }
+      ],
+      "kind": "standard"
+    },
+    {
+      "id": "floral-fruit-claypot-milk",
+      "name": {
+        "ru": "Цветочно-фруктовое молоко в горшочке",
+        "en": "Floral Fruit Claypot Milk",
+        "fr": "Lait aux fleurs et aux fruits en pot",
+        "es": "Leche floral afrutada en frasco",
+        "de": "Blütenfrucht-Dosenmilch",
+        "it": "Latte in vasetto con fiori e frutta",
+        "pt": "Potinho com Leite<COMMA> Frutas e Flores"
+      },
+      "image": "/images/recipes/floral-fruit-claypot-milk.webp",
+      "power": 35,
+      "effect": null,
+      "ingredients": [
+        {
+          "type": "ingredient",
+          "ingredientId": "milk",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "category",
+          "category": "fruit-or-flower",
+          "quantity": 1,
+          "quality": "normal"
+        }
+      ],
+      "kind": "standard"
+    },
+    {
+      "id": "dragon-fruit-and-mango-yogurt",
+      "name": {
+        "ru": "Йогурт с питахайей и манго",
+        "en": "Dragon Fruit & Mango Yogurt",
+        "fr": "Yaourt pitaya-mangue",
+        "es": "Yogur de fruta del dragón con mango",
+        "de": "Drachenfrucht-Mango-Joghurt",
+        "it": "Yogurt mango e frutto del drago",
+        "pt": "Creme de Pitaia com Manga"
+      },
+      "image": "/images/recipes/dragon-fruit-and-mango-yogurt.webp",
+      "power": 60,
+      "effect": {
+        "effectId": "power-spread",
+        "level": 1
+      },
+      "ingredients": [
+        {
+          "type": "ingredient",
+          "ingredientId": "dragon-fruit",
+          "quantity": 1,
+          "quality": "purple"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "mango",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "milk",
+          "quantity": 1,
+          "quality": "normal"
+        }
+      ],
+      "kind": "standard"
+    },
+    {
+      "id": "pinecarrot-blaze",
+      "name": {
+        "ru": "Ананасово-морковный микс",
+        "en": "Pinecarrot Blaze",
+        "fr": "Carotte et ananas enflammés",
+        "es": "Piña y zanahoria en llamas",
+        "de": "Ananas-Möhren-Grillsensation",
+        "it": "Ravanellini di fuoco",
+        "pt": "Lala Flamejante"
+      },
+      "image": "/images/recipes/pinecarrot-blaze.webp",
+      "power": 35,
+      "effect": null,
+      "ingredients": [
+        {
+          "type": "ingredient",
+          "ingredientId": "pineapple",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "carrot",
+          "quantity": 1,
+          "quality": "normal"
+        }
+      ],
+      "kind": "standard"
+    },
+    {
+      "id": "berry-bloom-milk",
+      "name": {
+        "ru": "Цветочно-клубничное молоко",
+        "en": "Berry Bloom Milk",
+        "fr": "Lait floral aux baies",
+        "es": "Leche floral de bayas",
+        "de": "Beeren-Blütenmilch",
+        "it": "Latte floreale ai frutti di bosco",
+        "pt": "Frutas Vermelhas com Flores e Leite"
+      },
+      "image": "/images/recipes/berry-bloom-milk.webp",
+      "power": 60,
+      "effect": {
+        "effectId": "spreading-joy",
+        "level": 1
+      },
+      "ingredients": [
+        {
+          "type": "ingredient",
+          "ingredientId": "strawberry",
+          "quantity": 1,
+          "quality": "purple"
+        },
+        {
+          "type": "category",
+          "category": "flower",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "milk",
+          "quantity": 1,
+          "quality": "normal"
+        }
+      ],
+      "kind": "standard"
+    },
+    {
+      "id": "dreamy-melonberry-juice",
+      "name": {
+        "ru": "Сказочный дынно-клубничный сок",
+        "en": "Dreamy Melonberry Juice",
+        "fr": "Jus aux melobaies onirique",
+        "es": "Zumo de melón y bayas de ensueño",
+        "de": "Traumhafter Melonen-Beerensaft",
+        "it": "Succo al melone e frutti di bosco da sogno",
+        "pt": "Suco de Melão e Frutas Vermelhas dos Sonhos"
+      },
+      "image": "/images/recipes/dreamy-melonberry-juice.webp",
+      "power": 170,
+      "effect": {
+        "effectId": "quick-tilling",
+        "level": 2
+      },
+      "ingredients": [
+        {
+          "type": "ingredient",
+          "ingredientId": "strawberry",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "blueberry",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "apple",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "melon",
+          "quantity": 1,
+          "quality": "gold"
+        }
+      ],
+      "kind": "standard"
+    },
+    {
+      "id": "orchard-party-no-1",
+      "name": {
+        "ru": "Фруктовое ассорти №1",
+        "en": "Orchard Party No. 1",
+        "fr": "Fête du verger n° 1",
+        "es": "Fiesta del vergel n.º{NON_BREAK_SPACE}1",
+        "de": "Obstparty Nr. 1",
+        "it": "Festa nel frutteto n. 1",
+        "pt": "Festa das Frutas Silvestres Nº 1"
+      },
+      "image": "/images/recipes/orchard-party-no-1.webp",
+      "power": 60,
+      "effect": null,
+      "ingredients": [
+        {
+          "type": "ingredient",
+          "ingredientId": "mango",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "plum",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "avocado",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "apple",
+          "quantity": 1,
+          "quality": "normal"
+        }
+      ],
+      "kind": "standard"
+    },
+    {
+      "id": "tomato-potato-cakes",
+      "name": {
+        "ru": "Запечённые картофельные оладьи с помидорами",
+        "en": "Tomato Potato Cakes",
+        "fr": "Galette de pommes de terre à la tomate",
+        "es": "Tortitas de patata al horno con tomate",
+        "de": "Gebackene Tomaten-Kartoffelpuffer",
+        "it": "Frittelle di patate al pomodoro",
+        "pt": "Bolinho de Batata Assada com Tomate"
+      },
+      "image": "/images/recipes/tomato-potato-cakes.webp",
+      "power": 35,
+      "effect": null,
+      "ingredients": [
+        {
+          "type": "ingredient",
+          "ingredientId": "potato",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "tomato",
+          "quantity": 1,
+          "quality": "normal"
+        }
+      ],
+      "kind": "standard"
+    },
+    {
+      "id": "fruity-popcorn",
+      "name": {
+        "ru": "Фруктовый попкорн",
+        "en": "Fruity Popcorn",
+        "fr": "Pop-corn fruité",
+        "es": "Palomitas frutales",
+        "de": "Fruchtiges Popcorn",
+        "it": "Popcorn di frutta",
+        "pt": "Pipoca com Sabor de Fruta"
+      },
+      "image": "/images/recipes/fruity-popcorn.webp",
+      "power": 50,
+      "effect": null,
+      "ingredients": [
+        {
+          "type": "ingredient",
+          "ingredientId": "corn",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "category",
+          "category": "red-fruit",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "category",
+          "category": "yellow-fruit",
+          "quantity": 1,
+          "quality": "normal"
+        }
+      ],
+      "kind": "standard"
+    },
+    {
+      "id": "blueberry-souffle",
+      "name": {
+        "ru": "Черничные панкейки со сливками",
+        "en": "Blueberry Souffle",
+        "fr": "Pancakes moelleux aux myrtilles",
+        "es": "Tortitas con arándanos",
+        "de": "Heidelbeer-Sahne-Eierkuchen",
+        "it": "Pancake ai mirtilli",
+        "pt": "Panqueca de Mirtilo com Leite Cremoso"
+      },
+      "image": "/images/recipes/blueberry-souffle.webp",
+      "power": 70,
+      "effect": {
+        "effectId": "quick-tilling",
+        "level": 1
+      },
+      "ingredients": [
+        {
+          "type": "ingredient",
+          "ingredientId": "blueberry",
+          "quantity": 1,
+          "quality": "purple"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "wheat",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "milk",
+          "quantity": 1,
+          "quality": "normal"
+        }
+      ],
+      "kind": "standard"
+    },
+    {
+      "id": "dreamy-cottage-pie",
+      "name": {
+        "ru": "Сказочный хрустящий картофельный пирог",
+        "en": "Dreamy Cottage Pie",
+        "fr": "Tourte aux pommes de terre onirique",
+        "es": "Pastel de patata compacto de ensueño",
+        "de": "Traumhafte Kartoffelpastete",
+        "it": "Tortino di patate esplosivo da sogno",
+        "pt": "Torta de Batata dos Sonhos"
+      },
+      "image": "/images/recipes/dreamy-cottage-pie.webp",
+      "power": 180,
+      "effect": {
+        "effectId": "power-spread",
+        "level": 3
+      },
+      "ingredients": [
+        {
+          "type": "ingredient",
+          "ingredientId": "milk",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "category",
+          "category": "grain",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "meat",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "potato",
+          "quantity": 1,
+          "quality": "gold"
+        }
+      ],
+      "kind": "standard"
+    },
+    {
+      "id": "dreamy-pineapple-lava-tart",
+      "name": {
+        "ru": "Сказочный ананасовый тарт с кремом",
+        "en": "Dreamy Pineapple Lava Tart",
+        "fr": "Tarte à l'ananas au cœur coulant onirique",
+        "es": "Tartaleta de piña con relleno de ensueño",
+        "de": "Traumhafte Ananastarte mit flüssigem Kern",
+        "it": "Tortino all'ananas con cuore fondente da sogno",
+        "pt": "Torta de Abacaxi com Recheio Cremoso dos Sonhos"
+      },
+      "image": "/images/recipes/dreamy-pineapple-lava-tart.webp",
+      "power": 180,
+      "effect": {
+        "effectId": "power-spread",
+        "level": 3
+      },
+      "ingredients": [
+        {
+          "type": "ingredient",
+          "ingredientId": "egg",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "wheat",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "milk",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "pineapple",
+          "quantity": 1,
+          "quality": "gold"
+        }
+      ],
+      "kind": "standard"
+    },
+    {
+      "id": "dreamy-dragon-lava-cake",
+      "name": {
+        "ru": "Сказочный фондан с питахайей",
+        "en": "Dreamy Dragon Lava Cake",
+        "fr": "Gâteau au cœur fondant onirique",
+        "es": "Pastel de fruta del dragón con relleno de ensueño",
+        "de": "Traumhafter Feuerkuchen mit flüssigem Kern",
+        "it": "Torta di fuoco con cuore fondente da sogno",
+        "pt": "Bolo Vulcão Flamejante dos Sonhos"
+      },
+      "image": "/images/recipes/dreamy-dragon-lava-cake.webp",
+      "power": 180,
+      "effect": {
+        "effectId": "power-spread",
+        "level": 3
+      },
+      "ingredients": [
+        {
+          "type": "ingredient",
+          "ingredientId": "wheat",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "milk",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "egg",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "dragon-fruit",
+          "quantity": 1,
+          "quality": "gold"
+        }
+      ],
+      "kind": "standard"
+    },
+    {
+      "id": "dreamy-wheatstack-burger",
+      "name": {
+        "ru": "Сказочный слоёный бургер",
+        "en": "Dreamy Wheatstack Burger",
+        "fr": "Burger mille-feuille onirique",
+        "es": "Hamburguesa de capas de trigo de ensueño",
+        "de": "Traumhafter Weizen-Schichtburger",
+        "it": "Hamburger di grano multistrato da sogno",
+        "pt": "Hambúrguer Mil-Folhas dos Sonhos"
+      },
+      "image": "/images/recipes/dreamy-wheatstack-burger.webp",
+      "power": 170,
+      "effect": {
+        "effectId": "power-spread",
+        "level": 3
+      },
+      "ingredients": [
+        {
+          "type": "ingredient",
+          "ingredientId": "cabbage",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "egg",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "meat",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "wheat",
+          "quantity": 1,
+          "quality": "gold"
+        }
+      ],
+      "kind": "standard"
+    },
+    {
+      "id": "dreamy-minced-garlic-seafood-platter",
+      "name": {
+        "ru": "Сказочная тарелка-ассорти морепродуктов с чесноком",
+        "en": "Dreamy Minced Garlic Seafood Platter",
+        "fr": "Assiette de fruits de mer à l'ail onirique",
+        "es": "Fuente de marisco al ajillo de ensueño",
+        "de": "Traumhaftes Knoblauch-Meeresfrüchte-Curry",
+        "it": "Curry di mare all'aglio da sogno",
+        "pt": "Curry de Alho dos Sonhos"
+      },
+      "image": "/images/recipes/dreamy-minced-garlic-seafood-platter.webp",
+      "power": 170,
+      "effect": {
+        "effectId": "lightfoot",
+        "level": 3
+      },
+      "ingredients": [
+        {
+          "type": "ingredient",
+          "ingredientId": "lobster",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "category",
+          "category": "seafood",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "crab",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "garlic",
+          "quantity": 1,
+          "quality": "gold"
+        }
+      ],
+      "kind": "standard"
+    },
+    {
+      "id": "crispy-stuffed-eggplant",
+      "name": {
+        "ru": "Хрустящие фаршированные баклажаны",
+        "en": "Crispy Stuffed Eggplant",
+        "fr": "Aubergines farcies croustillantes",
+        "es": "Berenjenas rellenas crujientes",
+        "de": "Knusprige Auberginentaschen",
+        "it": "Melanzana ripiena croccante",
+        "pt": "Berinjela Recheada Crocante"
+      },
+      "image": "/images/recipes/crispy-stuffed-eggplant.webp",
+      "power": 45,
+      "effect": null,
+      "ingredients": [
+        {
+          "type": "ingredient",
+          "ingredientId": "eggplant",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "ingredient",
+          "ingredientId": "meat",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "category",
+          "category": "grain",
+          "quantity": 1,
+          "quality": "normal"
+        }
+      ],
+      "kind": "standard"
+    },
+    {
+      "id": "celebration-cake",
+      "name": {
+        "ru": "Торт «Праздничный момент»",
+        "en": "Celebration Cake",
+        "fr": "Gâteau de célébration",
+        "es": "Tarta de celebración",
+        "de": "Festtagstorte",
+        "it": "Torta delle occasioni speciali",
+        "pt": "Bolo Festivo"
+      },
+      "image": "/images/recipes/celebration-cake.webp",
+      "power": 50,
+      "effect": null,
+      "ingredients": [
+        {
+          "type": "category",
+          "category": "fruit",
+          "quantity": 1,
+          "quality": "normal"
+        },
+        {
+          "type": "category",
+          "category": "grain",
+          "quantity": 1,
+          "quality": "normal"
+        }
+      ],
+      "kind": "secret"
     }
   ]
 }
