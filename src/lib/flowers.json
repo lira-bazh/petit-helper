@@ -1685,7 +1685,7 @@
       "resultId": "dahlia-amethyst"
     },
     {
-      "parentIds": [],
+      "parentIds": ["dahlia-cream", "dahlia-pastel-pink"],
       "resultId": "dahlia-blush"
     },
     {
@@ -1717,11 +1717,11 @@
       "resultId": "canna-saffron"
     },
     {
-      "parentIds": [],
+      "parentIds": ["canna-blush", "canna-jade-gold"],
       "resultId": "canna-champagne"
     },
     {
-      "parentIds": [],
+      "parentIds": ["canna-saffron", "canna-saffron"],
       "resultId": "canna-jade-gold"
     },
     {
@@ -1736,11 +1736,11 @@
       "resultId": "moss-rose-blush"
     },
     {
-      "parentIds": [],
+      "parentIds": ["moss-rose-blush", "moss-rose-blush"],
       "resultId": "moss-rose-pink-sunset"
     },
     {
-      "parentIds": [],
+      "parentIds": ["moss-rose-yellow", "moss-rose-blush"],
       "resultId": "moss-rose-sunset"
     },
     {
@@ -1765,6 +1765,10 @@
       "resultId": "bellflower-starlace"
     },
     {
+      "parentIds": ["bellflower-rose-pink", "bellflower-rose-pink"],
+      "resultId": "bellflower-starlace"
+    },
+    {
       "parentIds": ["violet-violet", "violet-pink"],
       "resultId": "violet-fuchsia"
     },
@@ -1783,7 +1787,7 @@
       "resultId": "violet-twilight"
     },
     {
-      "parentIds": [],
+      "parentIds": ["violet-twilight", "violet-twilight"],
       "resultId": "violet-black-velvet"
     },
     {
@@ -1808,7 +1812,7 @@
       "resultId": "winter-adonis-sky-blue"
     },
     {
-      "parentIds": [],
+      "parentIds": ["winter-adonis-white", "winter-adonis-sky-blue"],
       "resultId": "winter-adonis-frostwhite"
     },
     {
