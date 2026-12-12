@@ -2,9 +2,11 @@ import { createCipheriv, createHash } from "node:crypto";
 import { existsSync, mkdirSync, readFileSync, realpathSync, writeFileSync } from "node:fs";
 import { basename, dirname, isAbsolute, join, resolve, sep } from "node:path";
 
-// Verified against live_0.95 / revision 1217551. These are data-table RVAs,
-// not functions: the DLL is read as bytes and is never loaded or executed.
-const playerHash = "b28d3cb0990cec4366704aa21d448aa3464cd2a6c6afe1b226fadc71a794d7a8";
+// Offsets relative to the data-table RVAs from live_0.95.
+const tableShifts = new Map([
+  ["b28d3cb0990cec4366704aa21d448aa3464cd2a6c6afe1b226fadc71a794d7a8", 0], // live_0.95
+  ["a323a3fbdfbaf6f3f0ea852080a04e6e751c5c7e8c76507347ca685320f1f961", 0x630c0], // live_1.0
+]);
 const [gameArgument, archiveArgument, outputArgument] = process.argv.slice(2);
 if (!gameArgument || !archiveArgument || !outputArgument) {
   throw new Error("Usage: pnpm exec node scripts/unpack-blk.mts <game directory> <archive.blk> <new output directory>");
@@ -20,11 +22,14 @@ if (actualOutputPath === gamePath || actualOutputPath.startsWith(gamePath + sep)
 }
 const dll = readFileSync(join(gamePath, "UnityPlayer.dll"));
 const sha256 = (data: Buffer) => createHash("sha256").update(data).digest("hex");
-if (sha256(dll) !== playerHash) throw new Error("Unsupported UnityPlayer.dll: crypto table locations must be checked for this build.");
+const playerHash = sha256(dll);
+const tableShift = tableShifts.get(playerHash);
+if (tableShift === undefined) throw new Error("Unsupported UnityPlayer.dll: crypto table locations must be checked for this build.");
 const pe = dll.readUInt32LE(0x3c);
 const sectionCount = dll.readUInt16LE(pe + 6);
 const sectionStart = pe + 24 + dll.readUInt16LE(pe + 20);
-function table(rva: number, length: number): Buffer {
+const table = (originalRva: number, length: number): Buffer => {
+  const rva = originalRva + tableShift;
   for (let index = 0; index < sectionCount; index++) {
     const section = sectionStart + index * 40;
     const start = dll.readUInt32LE(section + 12);
@@ -35,7 +40,7 @@ function table(rva: number, length: number): Buffer {
     }
   }
   throw new Error("Crypto table is outside the DLL sections.");
-}
+};
 function multiply(a: number, b: number): number {
   let result = 0;
   for (let bit = 0; bit < 8; bit++) {
