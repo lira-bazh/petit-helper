@@ -19,7 +19,7 @@
         "en": "Mooncycle Rose",
         "fr": "Rose lunaire",
         "es": "Rosa ciclolunar",
-        "de": "Mondzyklus-Rose",
+        "de": "Edelrose",
         "it": "Rosa lunare",
         "pt": "Rosa Lunar"
       }
@@ -45,7 +45,7 @@
         "es": "Dalia enana",
         "de": "Zwergdahlie",
         "it": "Dalia nana",
-        "pt": "Dália Anã"
+        "pt": "Dália"
       }
     },
     {
@@ -81,7 +81,7 @@
         "es": "Agapanto",
         "de": "Schmucklilie",
         "it": "Agapanto",
-        "pt": "Agapanto"
+        "pt": "Lírio-do-nilo"
       }
     },
     {
@@ -105,7 +105,7 @@
         "es": "Canna",
         "de": "Canna",
         "it": "Canna",
-        "pt": "Canna"
+        "pt": "Cana"
       }
     },
     {
@@ -117,7 +117,7 @@
         "es": "Verdolaga",
         "de": "Portulakröschen",
         "it": "Rosa moscata",
-        "pt": "Portulaca"
+        "pt": "Onze-horas"
       }
     },
     {
@@ -136,7 +136,7 @@
       "id": "violet",
       "name": {
         "ru": "Фиалка",
-        "en": "Violet",
+        "en": "Stock",
         "fr": "Violette",
         "es": "Violeta",
         "de": "Veilchen",
@@ -152,6 +152,7 @@
         "fr": "Adonis de l'amour",
         "es": "Adonis de invierno",
         "de": "Winter-Adonisröschen",
+        "it": "Fiordighiaccio",
         "pt": "Flor Glacial"
       }
     },
@@ -163,6 +164,7 @@
         "fr": "Pétunia",
         "es": "Petunia enana",
         "de": "Petunie",
+        "it": "Petunia",
         "pt": "Petúnia"
       }
     }
@@ -222,6 +224,7 @@
         "fr": "Mandarine",
         "es": "Naranja ardiente",
         "de": "Knallorange",
+        "it": "Arancione acceso",
         "pt": "Laranja Ardente"
       },
       "image": "/images/flowers/sunflower-bright-orange.webp",
@@ -236,7 +239,8 @@
         "fr": "Crème",
         "es": "Amarillo crema",
         "de": "Cremefarbene",
-        "pt": "Amarelo Creme"
+        "it": "Giallo crema",
+        "pt": "Creme"
       },
       "image": "/images/flowers/sunflower-cream-yellow.webp",
       "quality": "blue"
@@ -247,8 +251,10 @@
       "colorName": {
         "ru": "Бледно-розовый",
         "en": "Pastel Pink",
-        "fr": "Rose pâle",
+        "fr": "Rose pastel",
         "es": "Rosa palo",
+        "de": "Zartrosa",
+        "it": "Rosa pallido",
         "pt": "Rosa-claro"
       },
       "image": "/images/flowers/sunflower-pastel-pink.webp",
@@ -293,7 +299,8 @@
         "fr": "Turquoise",
         "es": "Turquesa",
         "de": "Türkise",
-        "it": "Turchese"
+        "it": "Turchese",
+        "pt": "Ciano"
       },
       "image": "/images/flowers/mooncycle-rose-teal.webp",
       "quality": "white"
@@ -305,9 +312,10 @@
         "ru": "Сумеречно-пурпурная",
         "en": "Mauve",
         "fr": "Lavande",
-        "es": "Morada crepuscular",
+        "es": "Morado crepuscular",
         "de": "Blasslila",
-        "pt": "Roxo Crepúsculo"
+        "it": "Viola",
+        "pt": "Lilás"
       },
       "image": "/images/flowers/mooncycle-rose-twilight-purple.webp",
       "quality": "blue"
@@ -321,7 +329,8 @@
         "fr": "Crème",
         "es": "Amarillo crema",
         "de": "Cremefarbene",
-        "pt": "Amarelo Creme"
+        "it": "Crema",
+        "pt": "Creme"
       },
       "image": "/images/flowers/mooncycle-rose-cream-yellow.webp",
       "quality": "blue"
@@ -335,7 +344,8 @@
         "fr": "Velours noir",
         "es": "De terciopelo negro",
         "de": "Schwarzer Samt",
-        "pt": "Preto Veludo"
+        "it": "Velluto nero",
+        "pt": "Roxo-veludo"
       },
       "image": "/images/flowers/mooncycle-rose-black-velvet.webp",
       "quality": "purple"
@@ -389,12 +399,13 @@
       "id": "amaryllis-blush",
       "speciesId": "amaryllis",
       "colorName": {
-        "ru": "Молочно-персиковый",
+        "ru": "Кремово-персиковый",
         "en": "Blush",
         "fr": "Rosée",
         "es": "De melocotón cremoso",
         "de": "Pfirsichfarbener",
-        "pt": "Pêssego Creme"
+        "it": "Pesca tenue",
+        "pt": "Rosê"
       },
       "image": "/images/flowers/amaryllis-peach-pink.webp",
       "quality": "blue"
@@ -403,12 +414,13 @@
       "id": "amaryllis-canary",
       "speciesId": "amaryllis",
       "colorName": {
-        "ru": "Канареечно-желтый",
+        "ru": "Канареечно-жёлтый",
         "en": "Canary",
         "fr": "Canari",
         "es": "Amarillo canario",
         "de": "Kanariengelber",
-        "pt": "Amarelo Canário"
+        "it": "Giallo canarino",
+        "pt": "Amarelo-canário"
       },
       "image": "/images/flowers/amaryllis-canary.webp",
       "quality": "blue"
@@ -419,9 +431,11 @@
       "colorName": {
         "ru": "Лазурный",
         "en": "Lime",
-        "fr": "Azurée",
+        "fr": "Écume de mer",
         "es": "De verano verde",
-        "pt": "Azul de verão"
+        "de": "Meerblauer",
+        "it": "Turchese",
+        "pt": "Verde-limão"
       },
       "image": "/images/flowers/amaryllis-lime.webp",
       "quality": "purple"
@@ -478,9 +492,10 @@
         "ru": "Кремово-жёлтый",
         "en": "Cream",
         "fr": "Crème",
-        "es": "Amarilla crema",
+        "es": "Amarillo crema",
         "de": "Cremefarbene",
-        "pt": "Amarelo Creme"
+        "it": "Giallo crema",
+        "pt": "Creme"
       },
       "image": "/images/flowers/dahlia-cream-yellow.webp",
       "quality": "blue"
@@ -489,12 +504,13 @@
       "id": "dahlia-pastel-pink",
       "speciesId": "dahlia",
       "colorName": {
-        "ru": "Светло-розовый",
+        "ru": "Бледно-розовый",
         "en": "Pastel Pink",
         "fr": "Rose pastel",
         "es": "Rosa palo",
         "de": "Zartrosa",
-        "pt": "Rosa Claro"
+        "it": "Rosa pastello",
+        "pt": "Rosa-claro"
       },
       "image": "/images/flowers/dahlia-pastel-pink.webp",
       "quality": "blue"
@@ -505,9 +521,10 @@
       "colorName": {
         "ru": "Ярко-малиновый",
         "en": "Amethyst",
-        "fr": "Magenta",
+        "fr": "Améthyste",
         "es": "Magenta",
         "de": "Magentarote",
+        "it": "Magenta",
         "pt": "Fúcsia"
       },
       "image": "/images/flowers/dahlia-amethyst.webp",
@@ -522,7 +539,8 @@
         "fr": "Rosé",
         "es": "De melocotón cremoso",
         "de": "Pfirsichfarbene",
-        "pt": "Pêssego Creme"
+        "it": "Pesca tenue",
+        "pt": "Rosê"
       },
       "image": "/images/flowers/dahlia-blush.webp",
       "quality": "purple"
@@ -581,7 +599,8 @@
         "fr": "Rosée",
         "es": "De melocotón cremoso",
         "de": "Pfirsichfarbene",
-        "pt": "Pêssego Creme"
+        "it": "Pesca tenue",
+        "pt": "Rosê"
       },
       "image": "/images/flowers/king-protea-peach-pink.webp",
       "quality": "blue"
@@ -592,10 +611,11 @@
       "colorName": {
         "ru": "Чайного цвета",
         "en": "Russet",
-        "fr": "Antique",
+        "fr": "Brun roux",
         "es": "De rosa té",
         "de": "Altrosa",
-        "pt": "Rosa Chá"
+        "it": "Tè rosa",
+        "pt": "Rosa-chá"
       },
       "image": "/images/flowers/king-protea-ginger.webp",
       "quality": "blue"
@@ -609,6 +629,7 @@
         "fr": "Crépuscule",
         "es": "De crepúsculo ardiente",
         "de": "Abendrote",
+        "it": "Tramonto",
         "pt": "Escarlate Ardente"
       },
       "image": "/images/flowers/king-protea-sunset.webp",
@@ -667,7 +688,9 @@
         "en": "Golden Yellow",
         "fr": "Jaune brillant",
         "es": "Amarillo brillante",
-        "pt": "Amarelo radiante"
+        "de": "Leuchtend gelbe",
+        "it": "Giallo splendente",
+        "pt": "Amarelo Radiante"
       },
       "image": "/images/flowers/lily-sunny.webp",
       "quality": "blue"
@@ -681,7 +704,8 @@
         "fr": "Lavande",
         "es": "Morado crepuscular",
         "de": "Blasslila",
-        "pt": "Roxo Crepúsculo"
+        "it": "Lavanda",
+        "pt": "Lilás"
       },
       "image": "/images/flowers/lily-twilight-purple.webp",
       "quality": "blue"
@@ -695,7 +719,8 @@
         "fr": "Velours noir",
         "es": "De terciopelo negro",
         "de": "Schwarzer Samt",
-        "pt": "Preto Veludo"
+        "it": "Velluto nero",
+        "pt": "Roxo-veludo"
       },
       "image": "/images/flowers/lily-black-velvet.webp",
       "quality": "purple"
@@ -750,11 +775,12 @@
       "speciesId": "agapanthus",
       "colorName": {
         "ru": "Сине-белый",
-        "en": "Blue and White",
+        "en": "Blue Ice",
         "fr": "Bleue et blanche",
         "es": "Azul y blanco",
         "de": "Blau-weiße",
-        "pt": "Branco e Preto"
+        "it": "Blu e bianco",
+        "pt": "Azul e Branco"
       },
       "image": "/images/flowers/agapanthus-blue-and-white.webp",
       "quality": "blue"
@@ -763,12 +789,13 @@
       "id": "agapanthus-blush",
       "speciesId": "agapanthus",
       "colorName": {
-        "ru": "Молочно-персиковый",
+        "ru": "Кремово-персиковый",
         "en": "Blush",
         "fr": "Rosée",
         "es": "De melocotón cremoso",
         "de": "Pfirsichfarbene",
-        "pt": "Pêssego Creme"
+        "it": "Pesca tenue",
+        "pt": "Rosê"
       },
       "image": "/images/flowers/agapanthus-pinkish.webp",
       "quality": "blue"
@@ -782,7 +809,8 @@
         "fr": "Bleu pastel",
         "es": "Azul celeste",
         "de": "Zartblaue",
-        "pt": "Azul Claro"
+        "it": "Azzurro tenue",
+        "pt": "Azul-bebê"
       },
       "image": "/images/flowers/agapanthus-baby-blue.webp",
       "quality": "purple"
@@ -796,7 +824,8 @@
         "fr": "Velours noir",
         "es": "De terciopelo negro",
         "de": "Schwarzer Samt",
-        "pt": "Preto Veludo"
+        "it": "Velluto nero",
+        "pt": "Roxo-veludo"
       },
       "image": "/images/flowers/agapanthus-black-velvet.webp",
       "quality": "purple"
@@ -850,12 +879,13 @@
       "id": "daisy-champagne",
       "speciesId": "daisy",
       "colorName": {
-        "ru": "Шампань",
-        "en": "Champagne",
-        "fr": "Champagne",
-        "es": "Champán",
-        "de": "Cremegelbes",
-        "pt": "Champanhe"
+        "ru": "Бледно-розовая",
+        "en": "Pastel Pink",
+        "fr": "Rose pâle",
+        "es": "De rosa palo",
+        "de": "Zartrosa",
+        "it": "Rosa pallido",
+        "pt": "Rosa-claro"
       },
       "image": "/images/flowers/daisy-champagne.webp",
       "quality": "blue"
@@ -869,7 +899,8 @@
         "fr": "Écume de mer",
         "es": "De verano verde",
         "de": "Meerblaues",
-        "pt": "Verão Verdejante"
+        "it": "Turchese estiva",
+        "pt": "Verde-limão"
       },
       "image": "/images/flowers/daisy-lime.webp",
       "quality": "blue"
@@ -881,7 +912,9 @@
         "ru": "Аметистовая",
         "en": "Violet",
         "fr": "Violette",
-        "es": "Violeta",
+        "es": "Morada",
+        "de": "Lila",
+        "it": "Viola",
         "pt": "Violeta"
       },
       "image": "/images/flowers/daisy-purple.webp",
@@ -936,12 +969,13 @@
       "id": "canna-blush",
       "speciesId": "canna",
       "colorName": {
-        "ru": "Сливочно-персиковая",
+        "ru": "Кремово-персиковая",
         "en": "Blush",
         "fr": "Rosé",
         "es": "De melocotón cremoso",
         "de": "Pfirsichfarbene",
-        "pt": "Pêssego Creme"
+        "it": "Pesca tenue",
+        "pt": "Rosê"
       },
       "image": "/images/flowers/canna-pink.webp",
       "quality": "blue"
@@ -952,10 +986,11 @@
       "colorName": {
         "ru": "Шафрановая",
         "en": "Saffron",
-        "fr": "Doré",
+        "fr": "Safran",
         "es": "Dorada ardiente",
         "de": "Feurig goldene",
-        "pt": "Dourada Ardente"
+        "it": "Dorata",
+        "pt": "Mostarda"
       },
       "image": "/images/flowers/canna-saffron.webp",
       "quality": "blue"
@@ -964,11 +999,12 @@
       "id": "canna-champagne",
       "speciesId": "canna",
       "colorName": {
-        "ru": "Шампань",
+        "ru": "Цвета шампань",
         "en": "Champagne",
         "fr": "Champagne",
         "es": "Champán",
         "de": "Cremegelbe",
+        "it": "Champagne",
         "pt": "Champanhe"
       },
       "image": "/images/flowers/canna-champagne.webp",
@@ -982,7 +1018,9 @@
         "en": "Jade Gold",
         "fr": "Jade doré",
         "es": "De jade dorado",
-        "pt": "Dourada de Jade"
+        "de": "Cremegoldene",
+        "it": "Oro pallido",
+        "pt": "Ouro-jade"
       },
       "image": "/images/flowers/canna-jade-gold.webp",
       "quality": "purple"
@@ -1038,9 +1076,10 @@
       "colorName": {
         "ru": "Пунцовый",
         "en": "Fuchsia",
-        "fr": "Rose",
+        "fr": "Fuchsia",
         "es": "Carmesí",
         "de": "Scharlachrotes",
+        "it": "Fucsia",
         "pt": "Magenta"
       },
       "image": "/images/flowers/moss-rose-fuchsia.webp",
@@ -1055,7 +1094,8 @@
         "fr": "Mandarine",
         "es": "Naranja ardiente",
         "de": "Knalloranges",
-        "pt": "Laranja Ardente"
+        "it": "Arancione acceso",
+        "pt": "Tangerina"
       },
       "image": "/images/flowers/moss-rose-tangerine.webp",
       "quality": "blue"
@@ -1064,12 +1104,13 @@
       "id": "moss-rose-blush",
       "speciesId": "moss-rose",
       "colorName": {
-        "ru": "Персиковый",
+        "ru": "Кремово-персиковый",
         "en": "Blush",
         "fr": "Rosé",
         "es": "De melocotón cremoso",
         "de": "Pfirsichfarbenes",
-        "pt": "Pêssego Creme"
+        "it": "Pesca tenue",
+        "pt": "Rosê"
       },
       "image": "/images/flowers/moss-rose-blush.webp",
       "quality": "purple"
@@ -1079,11 +1120,12 @@
       "speciesId": "moss-rose",
       "colorName": {
         "ru": "Закатно-розовый",
-        "en": "Pink Sunset",
-        "fr": "Crépuscule rose",
+        "en": "Alpenglow",
+        "fr": "Rose crépuscule",
         "es": "Rosa crepuscular",
         "de": "Lachsrosa",
-        "pt": "Rosa Solar"
+        "it": "Tramonto rosa",
+        "pt": "Rosa-solar"
       },
       "image": "/images/flowers/moss-rose-pink-sunset.webp",
       "quality": "gold"
@@ -1092,12 +1134,13 @@
       "id": "moss-rose-sunset",
       "speciesId": "moss-rose",
       "colorName": {
-        "ru": "Сумеречно-огненный",
-        "en": "Sunset",
-        "fr": "Crépuscule",
-        "es": "De Crepúsculo ardiente",
-        "de": "Abendrotes",
-        "pt": "Crepúsculo Ardente"
+        "ru": "Закатно-багряный",
+        "en": "Amberglow",
+        "fr": "Lueur ambrée",
+        "es": "De arrebol",
+        "de": "Feinrosa",
+        "it": "Tramonto variopinto",
+        "pt": "Alaranjada"
       },
       "image": "/images/flowers/moss-rose-sunset.webp",
       "quality": "gold"
@@ -1141,7 +1184,8 @@
         "fr": "Rose pastel",
         "es": "Rosa claro",
         "de": "Pastellrosa",
-        "pt": "Rosa Claro"
+        "it": "Rosa pastello",
+        "pt": "Coral"
       },
       "image": "/images/flowers/bellflower-coral.webp",
       "quality": "blue"
@@ -1152,10 +1196,11 @@
       "colorName": {
         "ru": "Нежно-розовый",
         "en": "Rose Pink",
-        "fr": "Rosée",
+        "fr": "Rose",
         "es": "Rosa sonrojado",
         "de": "Dunkelrosa",
-        "pt": "Rosa Avermelhado"
+        "it": "Rosa chiaro",
+        "pt": "Rosada"
       },
       "image": "/images/flowers/bellflower-light-pink.webp",
       "quality": "purple"
@@ -1184,7 +1229,8 @@
         "fr": "Bleu ciel",
         "es": "Azul cielo",
         "de": "Himmelblaue",
-        "pt": "Azul Celeste"
+        "it": "Azzurra",
+        "pt": "Azul-celeste"
       },
       "image": "/images/flowers/bellflower-sky-blue.webp",
       "quality": "blue"
@@ -1198,6 +1244,7 @@
         "fr": "Étoilée",
         "es": "De infinidad estelar",
         "de": "Sternlicht",
+        "it": "Stellata",
         "pt": "Estelar"
       },
       "image": "/images/flowers/bellflower-starlace.webp",
@@ -1208,7 +1255,7 @@
       "speciesId": "violet",
       "colorName": {
         "ru": "Фиалка",
-        "en": "Violet",
+        "en": "Purple",
         "fr": "Violette",
         "es": "Violeta",
         "de": "Veilchen",
@@ -1252,11 +1299,12 @@
       "id": "violet-fuchsia",
       "speciesId": "violet",
       "colorName": {
-        "ru": "Багровая",
+        "ru": "Пунцовая",
         "en": "Fuchsia",
         "fr": "Fuchsia",
         "es": "Carmesí",
         "de": "Scharlachrotes",
+        "it": "Fucsia",
         "pt": "Magenta"
       },
       "image": "/images/flowers/violet-fuchsia.webp",
@@ -1271,7 +1319,8 @@
         "fr": "Primevère",
         "es": "Amarillo pálido",
         "de": "Zartgelbes",
-        "pt": "Amarelo Manteiga"
+        "it": "Giallo primula",
+        "pt": "Amarelo-manteiga"
       },
       "image": "/images/flowers/violet-primrose.webp",
       "quality": "blue"
@@ -1285,7 +1334,8 @@
         "fr": "Crépuscule",
         "es": "Crepuscular",
         "de": "Nachtfarbenes",
-        "pt": "Roxo Noturno"
+        "it": "Crepuscolo",
+        "pt": "Roxo-noturno"
       },
       "image": "/images/flowers/violet-twilight.webp",
       "quality": "purple"
@@ -1294,12 +1344,13 @@
       "id": "violet-black-velvet",
       "speciesId": "violet",
       "colorName": {
-        "ru": "Бархатно-чёрная",
-        "en": "Black Velvet",
-        "fr": "Velours noir",
-        "es": "De terciopelo negro",
-        "de": "Schwarzer Samt",
-        "pt": "Veludo Preto"
+        "ru": "Бархатно-дымчатая",
+        "en": "Dusty",
+        "fr": "Velours brumeux",
+        "es": "De terciopelo brumoso",
+        "de": "Nebelsamt",
+        "it": "Velluto nebbioso",
+        "pt": "Névoa"
       },
       "image": "/images/flowers/violet-black-velvet.webp",
       "quality": "gold"
@@ -1313,6 +1364,7 @@
         "fr": "Stellaire",
         "es": "De destello estelar",
         "de": "Sternenglanz",
+        "it": "Splendore stellare",
         "pt": "Estelar"
       },
       "image": "/images/flowers/violet-nightstar.webp",
@@ -1327,6 +1379,7 @@
         "fr": "Orange",
         "es": "Naranja",
         "de": "Oranges",
+        "it": "Arancione",
         "pt": "Laranja"
       },
       "image": "/images/flowers/winter-adonis-orange.webp",
@@ -1341,6 +1394,7 @@
         "fr": "Blanc",
         "es": "Blanco",
         "de": "Weißes",
+        "it": "Bianco",
         "pt": "Branca"
       },
       "image": "/images/flowers/winter-adonis-white.webp",
@@ -1355,6 +1409,7 @@
         "fr": "Rouge",
         "es": "Rojo",
         "de": "Rotes",
+        "it": "Rosso",
         "pt": "Vermelha"
       },
       "image": "/images/flowers/winter-adonis-red.webp",
@@ -1364,12 +1419,13 @@
       "id": "winter-adonis-blush",
       "speciesId": "winter-adonis",
       "colorName": {
-        "ru": "Молочно-персиковый",
+        "ru": "Кремово-персиковый",
         "en": "Blush",
         "fr": "Rosé",
         "es": "Melocotón cremoso",
         "de": "Pfirsichfarbenes",
-        "pt": "Pêssego Creme"
+        "it": "Cipria",
+        "pt": "Rosê"
       },
       "image": "/images/flowers/winter-adonis-blush.webp",
       "quality": "blue"
@@ -1383,6 +1439,7 @@
         "fr": "Crème",
         "es": "Amarillo crema",
         "de": "Cremefarbenes",
+        "it": "Crema",
         "pt": "Creme"
       },
       "image": "/images/flowers/winter-adonis-cream.webp",
@@ -1394,10 +1451,11 @@
       "colorName": {
         "ru": "Льдисто-голубой",
         "en": "Sky Blue",
-        "fr": "Bleu glace",
+        "fr": "Bleu clair",
         "es": "Azul claro",
         "de": "Hellblaues",
-        "pt": "Azul Gelado"
+        "it": "Azzurro",
+        "pt": "Azul-água"
       },
       "image": "/images/flowers/winter-adonis-sky-blue.webp",
       "quality": "purple"
@@ -1411,7 +1469,8 @@
         "fr": "Givré",
         "es": "Gélido",
         "de": "Frostweißes",
-        "pt": "Branco Gelo"
+        "it": "Brina",
+        "pt": "Gelo"
       },
       "image": "/images/flowers/winter-adonis-frostwhite.webp",
       "quality": "gold"
@@ -1422,9 +1481,10 @@
       "colorName": {
         "ru": "Лавандовая",
         "en": "Lavender",
-        "fr": "Mauve clair",
+        "fr": "Lavande",
         "es": "Lavanda",
         "de": "Helllila",
+        "it": "Lilla",
         "pt": "Lavanda"
       },
       "image": "/images/flowers/petunia-lavender.webp",
@@ -1436,9 +1496,10 @@
       "colorName": {
         "ru": "Рассветная",
         "en": "Dawn",
-        "fr": "Belle-de-jour",
+        "fr": "De l'aube",
         "es": "Alborada",
         "de": "Morgenrote",
+        "it": "Alba",
         "pt": "Da Alvorada"
       },
       "image": "/images/flowers/petunia-dawn.webp",
@@ -1453,7 +1514,8 @@
         "fr": "Bleu clair",
         "es": "Azul claro",
         "de": "Hellblaue",
-        "pt": "Azul Celeste"
+        "it": "Azzurra",
+        "pt": "Azul-água"
       },
       "image": "/images/flowers/petunia-sky-blue.webp",
       "quality": "purple"
@@ -1467,6 +1529,7 @@
         "fr": "Blanc",
         "es": "Blanca",
         "de": "Weiße",
+        "it": "Bianca",
         "pt": "Branca"
       },
       "image": "/images/flowers/petunia-white.webp",
@@ -1481,6 +1544,7 @@
         "fr": "Rouge",
         "es": "Roja",
         "de": "Rote",
+        "it": "Rossa",
         "pt": "Vermelha"
       },
       "image": "/images/flowers/petunia-red.webp",
@@ -1495,6 +1559,7 @@
         "fr": "Violet",
         "es": "Morada",
         "de": "Lila",
+        "it": "Viola",
         "pt": "Roxa"
       },
       "image": "/images/flowers/petunia-purple.webp",
@@ -1685,7 +1750,10 @@
       "resultId": "dahlia-amethyst"
     },
     {
-      "parentIds": ["dahlia-cream", "dahlia-pastel-pink"],
+      "parentIds": [
+        "dahlia-cream",
+        "dahlia-pastel-pink"
+      ],
       "resultId": "dahlia-blush"
     },
     {
@@ -1717,15 +1785,24 @@
       "resultId": "canna-saffron"
     },
     {
-      "parentIds": ["canna-blush", "canna-jade-gold"],
+      "parentIds": [
+        "canna-blush",
+        "canna-jade-gold"
+      ],
       "resultId": "canna-champagne"
     },
     {
-      "parentIds": ["canna-saffron", "canna-saffron"],
+      "parentIds": [
+        "canna-saffron",
+        "canna-saffron"
+      ],
       "resultId": "canna-jade-gold"
     },
     {
-      "parentIds": ["moss-rose-purple", "moss-rose-yellow"],
+      "parentIds": [
+        "moss-rose-purple",
+        "moss-rose-yellow"
+      ],
       "resultId": "moss-rose-tangerine"
     },
     {
@@ -1736,11 +1813,17 @@
       "resultId": "moss-rose-blush"
     },
     {
-      "parentIds": ["moss-rose-blush", "moss-rose-blush"],
+      "parentIds": [
+        "moss-rose-blush",
+        "moss-rose-blush"
+      ],
       "resultId": "moss-rose-pink-sunset"
     },
     {
-      "parentIds": ["moss-rose-yellow", "moss-rose-blush"],
+      "parentIds": [
+        "moss-rose-yellow",
+        "moss-rose-blush"
+      ],
       "resultId": "moss-rose-sunset"
     },
     {
@@ -1765,11 +1848,17 @@
       "resultId": "bellflower-starlace"
     },
     {
-      "parentIds": ["bellflower-rose-pink", "bellflower-rose-pink"],
+      "parentIds": [
+        "bellflower-rose-pink",
+        "bellflower-rose-pink"
+      ],
       "resultId": "bellflower-starlace"
     },
     {
-      "parentIds": ["violet-violet", "violet-pink"],
+      "parentIds": [
+        "violet-violet",
+        "violet-pink"
+      ],
       "resultId": "violet-fuchsia"
     },
     {
@@ -1787,7 +1876,10 @@
       "resultId": "violet-twilight"
     },
     {
-      "parentIds": ["violet-twilight", "violet-twilight"],
+      "parentIds": [
+        "violet-twilight",
+        "violet-twilight"
+      ],
       "resultId": "violet-black-velvet"
     },
     {
@@ -1812,7 +1904,10 @@
       "resultId": "winter-adonis-sky-blue"
     },
     {
-      "parentIds": ["winter-adonis-white", "winter-adonis-sky-blue"],
+      "parentIds": [
+        "winter-adonis-white",
+        "winter-adonis-sky-blue"
+      ],
       "resultId": "winter-adonis-frostwhite"
     },
     {

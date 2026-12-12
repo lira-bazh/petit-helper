@@ -784,6 +784,7 @@
       },
       "image": "/images/recipes/sizzling-mixed-fruit-skewers.webp",
       "power": 30,
+      "baseSellPrice": 10,
       "effect": null,
       "ingredients": [
         {
@@ -808,6 +809,7 @@
       },
       "image": "/images/recipes/fruity-wheat-milk.webp",
       "power": 60,
+      "baseSellPrice": 20,
       "effect": null,
       "ingredients": [
         {
@@ -844,6 +846,7 @@
       },
       "image": "/images/recipes/steamed-rice-cake.webp",
       "power": 50,
+      "baseSellPrice": 10,
       "effect": null,
       "ingredients": [
         {
@@ -880,6 +883,7 @@
       },
       "image": "/images/recipes/aromatic-fruit-tea.webp",
       "power": 30,
+      "baseSellPrice": 10,
       "effect": null,
       "ingredients": [
         {
@@ -904,6 +908,7 @@
       },
       "image": "/images/recipes/bamboo-apple-slushie.webp",
       "power": 60,
+      "baseSellPrice": 20,
       "effect": {
         "effectId": "mighty-strike",
         "level": 1
@@ -937,6 +942,7 @@
       },
       "image": "/images/recipes/sea-urchin-lobster-bisque.webp",
       "power": 40,
+      "baseSellPrice": 10,
       "effect": null,
       "ingredients": [
         {
@@ -967,6 +973,7 @@
       },
       "image": "/images/recipes/jumbo-fish-temaki.webp",
       "power": 90,
+      "baseSellPrice": 20,
       "effect": {
         "effectId": "quick-tilling",
         "level": 2
@@ -1006,6 +1013,7 @@
       },
       "image": "/images/recipes/tomato-and-shoot-borscht.webp",
       "power": 70,
+      "baseSellPrice": 20,
       "effect": {
         "effectId": "quick-tilling",
         "level": 1
@@ -1045,6 +1053,7 @@
       },
       "image": "/images/recipes/rainbow-fruit-rice-bowl.webp",
       "power": 110,
+      "baseSellPrice": 20,
       "effect": null,
       "ingredients": [
         {
@@ -1087,6 +1096,7 @@
       },
       "image": "/images/recipes/seasonal-veggie-bbq-party.webp",
       "power": 100,
+      "baseSellPrice": 20,
       "effect": {
         "effectId": "quick-tilling",
         "level": 2
@@ -1132,6 +1142,7 @@
       },
       "image": "/images/recipes/mushroom-soup.webp",
       "power": 30,
+      "baseSellPrice": 10,
       "effect": null,
       "ingredients": [
         {
@@ -1156,6 +1167,7 @@
       },
       "image": "/images/recipes/rustic-veggie-pizza.webp",
       "power": 60,
+      "baseSellPrice": 10,
       "effect": {
         "effectId": "quick-tilling",
         "level": 1
@@ -1195,6 +1207,7 @@
       },
       "image": "/images/recipes/grilled-shrimp-and-lobster-fruit-platter.webp",
       "power": 120,
+      "baseSellPrice": 50,
       "effect": {
         "effectId": "lightfoot",
         "level": 2
@@ -1234,6 +1247,7 @@
       },
       "image": "/images/recipes/veggie-stir-fry.webp",
       "power": 40,
+      "baseSellPrice": 10,
       "effect": {
         "effectId": "power-spread",
         "level": 1
@@ -1261,6 +1275,7 @@
       },
       "image": "/images/recipes/crab-and-clam-stir-fry.webp",
       "power": 45,
+      "baseSellPrice": 10,
       "effect": null,
       "ingredients": [
         {
@@ -1291,6 +1306,7 @@
       },
       "image": "/images/recipes/seafood-clay-pot-rice.webp",
       "power": 70,
+      "baseSellPrice": 20,
       "effect": {
         "effectId": "lightfoot",
         "level": 1
@@ -1324,6 +1340,7 @@
       },
       "image": "/images/recipes/fish-baked-clay-pot-rice.webp",
       "power": 45,
+      "baseSellPrice": 10,
       "effect": null,
       "ingredients": [
         {
@@ -1354,6 +1371,7 @@
       },
       "image": "/images/recipes/baked-rice-pudding.webp",
       "power": 35,
+      "baseSellPrice": 10,
       "effect": {
         "effectId": "mighty-strike",
         "level": 1
@@ -1381,6 +1399,7 @@
       },
       "image": "/images/recipes/grain-porridge.webp",
       "power": 40,
+      "baseSellPrice": 10,
       "effect": {
         "effectId": "mighty-strike",
         "level": 1
@@ -1408,6 +1427,7 @@
       },
       "image": "/images/recipes/hexian-rice-and-wheat-milk.webp",
       "power": 45,
+      "baseSellPrice": 10,
       "effect": null,
       "ingredients": [
         {
@@ -1444,6 +1464,7 @@
       },
       "image": "/images/recipes/prime-veggie-wheat-blend.webp",
       "power": 70,
+      "baseSellPrice": 20,
       "effect": {
         "effectId": "power-spread",
         "level": 1
@@ -1477,6 +1498,7 @@
       },
       "image": "/images/recipes/crystal-glazed-fish-with-rice.webp",
       "power": 90,
+      "baseSellPrice": 20,
       "effect": {
         "effectId": "anglers-strength",
         "level": 2
@@ -1516,6 +1538,7 @@
       },
       "image": "/images/recipes/carapulcra-stew.webp",
       "power": 90,
+      "baseSellPrice": 20,
       "effect": {
         "effectId": "quick-tilling",
         "level": 2
@@ -1549,6 +1572,7 @@
       },
       "image": "/images/recipes/country-style-congee.webp",
       "power": 40,
+      "baseSellPrice": 10,
       "effect": null,
       "ingredients": [
         {
@@ -1579,6 +1603,7 @@
       },
       "image": "/images/recipes/shellfish-congee.webp",
       "power": 45,
+      "baseSellPrice": 10,
       "effect": null,
       "ingredients": [
         {
@@ -1609,6 +1634,7 @@
       },
       "image": "/images/recipes/seafood-congee.webp",
       "power": 45,
+      "baseSellPrice": 10,
       "effect": null,
       "ingredients": [
         {
@@ -1639,6 +1665,7 @@
       },
       "image": "/images/recipes/strawberry-shortcake.webp",
       "power": 50,
+      "baseSellPrice": 10,
       "effect": null,
       "ingredients": [
         {
@@ -1675,6 +1702,7 @@
       },
       "image": "/images/recipes/shrimp-and-fish-tempura.webp",
       "power": 80,
+      "baseSellPrice": 20,
       "effect": {
         "effectId": "anglers-strength",
         "level": 1
@@ -1714,6 +1742,7 @@
       },
       "image": "/images/recipes/steamed-seafood.webp",
       "power": 45,
+      "baseSellPrice": 10,
       "effect": null,
       "ingredients": [
         {
@@ -1738,6 +1767,7 @@
       },
       "image": "/images/recipes/full-sail-shrimp-and-fish-soup.webp",
       "power": 40,
+      "baseSellPrice": 10,
       "effect": null,
       "ingredients": [
         {
@@ -1768,6 +1798,7 @@
       },
       "image": "/images/recipes/blissful-floral-and-fruit-tea.webp",
       "power": 30,
+      "baseSellPrice": 10,
       "effect": null,
       "ingredients": [
         {
@@ -1798,6 +1829,7 @@
       },
       "image": "/images/recipes/chilled-fruit-noodles.webp",
       "power": 60,
+      "baseSellPrice": 20,
       "effect": {
         "effectId": "power-spread",
         "level": 1
@@ -1831,6 +1863,7 @@
       },
       "image": "/images/recipes/spicy-smash-atouille-rice.webp",
       "power": 70,
+      "baseSellPrice": 20,
       "effect": {
         "effectId": "power-spread",
         "level": 1
@@ -1870,6 +1903,7 @@
       },
       "image": "/images/recipes/sea-breeze-pizza.webp",
       "power": 110,
+      "baseSellPrice": 20,
       "effect": {
         "effectId": "quick-tilling",
         "level": 2
@@ -1909,6 +1943,7 @@
       },
       "image": "/images/recipes/fried-fish-and-tomato-pizza.webp",
       "power": 60,
+      "baseSellPrice": 10,
       "effect": {
         "effectId": "anglers-strength",
         "level": 1
@@ -1948,6 +1983,7 @@
       },
       "image": "/images/recipes/seaside-skewers.webp",
       "power": 70,
+      "baseSellPrice": 20,
       "effect": {
         "effectId": "lightfoot",
         "level": 1
@@ -1987,6 +2023,7 @@
       },
       "image": "/images/recipes/cloud-froth-wheat-milk.webp",
       "power": 50,
+      "baseSellPrice": 20,
       "effect": {
         "effectId": "quick-tilling",
         "level": 1
@@ -2020,6 +2057,7 @@
       },
       "image": "/images/recipes/wheat-cake.webp",
       "power": 35,
+      "baseSellPrice": 10,
       "effect": null,
       "ingredients": [
         {
@@ -2050,6 +2088,7 @@
       },
       "image": "/images/recipes/vibrant-veggie-juice.webp",
       "power": 50,
+      "baseSellPrice": 10,
       "effect": null,
       "ingredients": [
         {
@@ -2086,6 +2125,7 @@
       },
       "image": "/images/recipes/spicy-lobster-soup.webp",
       "power": 90,
+      "baseSellPrice": 20,
       "effect": {
         "effectId": "lightfoot",
         "level": 2
@@ -2125,6 +2165,7 @@
       },
       "image": "/images/recipes/rice-cake-noodles-with-veggies-and-mushrooms.webp",
       "power": 80,
+      "baseSellPrice": 10,
       "effect": {
         "effectId": "mighty-strike",
         "level": 1
@@ -2170,6 +2211,7 @@
       },
       "image": "/images/recipes/seafood-combo-noodle-soup.webp",
       "power": 70,
+      "baseSellPrice": 20,
       "effect": {
         "effectId": "lightfoot",
         "level": 1
@@ -2203,6 +2245,7 @@
       },
       "image": "/images/recipes/rare-crab-and-spring-bamboo-broth.webp",
       "power": 80,
+      "baseSellPrice": 20,
       "effect": {
         "effectId": "mighty-strike",
         "level": 1
@@ -2236,6 +2279,7 @@
       },
       "image": "/images/recipes/grannys-veggie-fried-rice.webp",
       "power": 160,
+      "baseSellPrice": 20,
       "effect": {
         "effectId": "quick-tilling",
         "level": 3
@@ -2281,6 +2325,7 @@
       },
       "image": "/images/recipes/veggie-rice-yogurt.webp",
       "power": 35,
+      "baseSellPrice": 10,
       "effect": null,
       "ingredients": [
         {
@@ -2311,6 +2356,7 @@
       },
       "image": "/images/recipes/grilled-fish-and-veggies.webp",
       "power": 45,
+      "baseSellPrice": 10,
       "effect": null,
       "ingredients": [
         {
@@ -2341,6 +2387,7 @@
       },
       "image": "/images/recipes/campfire-grilled-fish.webp",
       "power": 90,
+      "baseSellPrice": 20,
       "effect": {
         "effectId": "anglers-strength",
         "level": 2
@@ -2374,6 +2421,7 @@
       },
       "image": "/images/recipes/fruit-infused-fish-stew.webp",
       "power": 70,
+      "baseSellPrice": 20,
       "effect": {
         "effectId": "anglers-strength",
         "level": 1
@@ -2407,6 +2455,7 @@
       },
       "image": "/images/recipes/mushroom-and-fish-broth.webp",
       "power": 40,
+      "baseSellPrice": 10,
       "effect": null,
       "ingredients": [
         {
@@ -2437,6 +2486,7 @@
       },
       "image": "/images/recipes/catch-of-the-day-soup.webp",
       "power": 40,
+      "baseSellPrice": 10,
       "effect": null,
       "ingredients": [
         {
@@ -2461,6 +2511,7 @@
       },
       "image": "/images/recipes/pineapple-grilled-fish-skewers.webp",
       "power": 45,
+      "baseSellPrice": 10,
       "effect": null,
       "ingredients": [
         {
@@ -2491,6 +2542,7 @@
       },
       "image": "/images/recipes/bamboo-infused-fish-soup.webp",
       "power": 80,
+      "baseSellPrice": 20,
       "effect": {
         "effectId": "anglers-strength",
         "level": 1
@@ -2530,6 +2582,7 @@
       },
       "image": "/images/recipes/dreamy-ruby-and-emerald-fish-feast.webp",
       "power": 140,
+      "baseSellPrice": 50,
       "effect": {
         "effectId": "anglers-strength",
         "level": 3
@@ -2569,6 +2622,7 @@
       },
       "image": "/images/recipes/dreamy-seabreeze-lobster-stew.webp",
       "power": 120,
+      "baseSellPrice": 20,
       "effect": {
         "effectId": "anglers-strength",
         "level": 2
@@ -2614,6 +2668,7 @@
       },
       "image": "/images/recipes/dreamy-fresh-catch-sushi.webp",
       "power": 180,
+      "baseSellPrice": 50,
       "effect": {
         "effectId": "anglers-strength",
         "level": 3
@@ -2653,6 +2708,7 @@
       },
       "image": "/images/recipes/veggie-soba.webp",
       "power": 40,
+      "baseSellPrice": 10,
       "effect": null,
       "ingredients": [
         {
@@ -2683,6 +2739,7 @@
       },
       "image": "/images/recipes/spring-noodle-soup.webp",
       "power": 40,
+      "baseSellPrice": 10,
       "effect": null,
       "ingredients": [
         {
@@ -2707,6 +2764,7 @@
       },
       "image": "/images/recipes/braised-hodgepodge.webp",
       "power": 70,
+      "baseSellPrice": 20,
       "effect": {
         "effectId": "quick-tilling",
         "level": 1
@@ -2746,6 +2804,7 @@
       },
       "image": "/images/recipes/hearty-fish-and-veggie-ramen.webp",
       "power": 90,
+      "baseSellPrice": 20,
       "effect": {
         "effectId": "quick-tilling",
         "level": 2
@@ -2785,6 +2844,7 @@
       },
       "image": "/images/recipes/seared-seafood-platter.webp",
       "power": 80,
+      "baseSellPrice": 20,
       "effect": {
         "effectId": "anglers-strength",
         "level": 1
@@ -2824,6 +2884,7 @@
       },
       "image": "/images/recipes/tomato-lobster-bisque.webp",
       "power": 40,
+      "baseSellPrice": 10,
       "effect": {
         "effectId": "power-spread",
         "level": 1
@@ -2857,6 +2918,7 @@
       },
       "image": "/images/recipes/tomato-braised-fish.webp",
       "power": 45,
+      "baseSellPrice": 10,
       "effect": null,
       "ingredients": [
         {
@@ -2887,6 +2949,7 @@
       },
       "image": "/images/recipes/tricolor-veggie-rice-bake.webp",
       "power": 110,
+      "baseSellPrice": 20,
       "effect": {
         "effectId": "power-spread",
         "level": 2
@@ -2932,6 +2995,7 @@
       },
       "image": "/images/recipes/fruity-rice-cake-trio.webp",
       "power": 110,
+      "baseSellPrice": 20,
       "effect": {
         "effectId": "power-spread",
         "level": 2
@@ -2977,6 +3041,7 @@
       },
       "image": "/images/recipes/carrot-and-meat-stew.webp",
       "power": 50,
+      "baseSellPrice": 20,
       "effect": {
         "effectId": "mighty-strike",
         "level": 1
@@ -3010,6 +3075,7 @@
       },
       "image": "/images/recipes/field-and-orchard-salad.webp",
       "power": 60,
+      "baseSellPrice": 10,
       "effect": null,
       "ingredients": [
         {
@@ -3046,6 +3112,7 @@
       },
       "image": "/images/recipes/fruit-and-veggie-juice.webp",
       "power": 35,
+      "baseSellPrice": 10,
       "effect": null,
       "ingredients": [
         {
@@ -3076,6 +3143,7 @@
       },
       "image": "/images/recipes/four-seasons-soup.webp",
       "power": 50,
+      "baseSellPrice": 20,
       "effect": {
         "effectId": "quick-tilling",
         "level": 1
@@ -3109,6 +3177,7 @@
       },
       "image": "/images/recipes/hexian-fruity-rice-drink.webp",
       "power": 50,
+      "baseSellPrice": 10,
       "effect": null,
       "ingredients": [
         {
@@ -3145,6 +3214,7 @@
       },
       "image": null,
       "power": 40,
+      "baseSellPrice": 10,
       "effect": null,
       "ingredients": [
         {
@@ -3181,6 +3251,7 @@
       },
       "image": "/images/recipes/fruit-crusted-baked-fish.webp",
       "power": 45,
+      "baseSellPrice": 20,
       "effect": null,
       "ingredients": [
         {
@@ -3211,6 +3282,7 @@
       },
       "image": "/images/recipes/floral-melon-pie.webp",
       "power": 70,
+      "baseSellPrice": 20,
       "effect": {
         "effectId": "power-spread",
         "level": 1
@@ -3250,6 +3322,7 @@
       },
       "image": "/images/recipes/floral-melon-tea.webp",
       "power": 40,
+      "baseSellPrice": 20,
       "effect": null,
       "ingredients": [
         {
@@ -3280,6 +3353,7 @@
       },
       "image": "/images/recipes/cream-cheese-garlic-bun.webp",
       "power": 50,
+      "baseSellPrice": 20,
       "effect": {
         "effectId": "quick-tilling",
         "level": 2
@@ -3319,6 +3393,7 @@
       },
       "image": "/images/recipes/mushroom-fruit-and-veggie-skewers.webp",
       "power": 40,
+      "baseSellPrice": 10,
       "effect": null,
       "ingredients": [
         {
@@ -3349,6 +3424,7 @@
       },
       "image": "/images/recipes/berry-rice-delight.webp",
       "power": 35,
+      "baseSellPrice": 10,
       "effect": null,
       "ingredients": [
         {
@@ -3379,6 +3455,7 @@
       },
       "image": "/images/recipes/dazzling-juice.webp",
       "power": 30,
+      "baseSellPrice": 10,
       "effect": null,
       "ingredients": [
         {
@@ -3398,6 +3475,7 @@
       },
       "image": "/images/recipes/dreamy-coast-seafood-feast.webp",
       "power": 170,
+      "baseSellPrice": 50,
       "effect": {
         "effectId": "lightfoot",
         "level": 3
@@ -3438,6 +3516,7 @@
       },
       "image": "/images/recipes/urchin-shell-steamed-egg.webp",
       "power": 70,
+      "baseSellPrice": 20,
       "effect": {
         "effectId": "lightfoot",
         "level": 1
@@ -3472,6 +3551,7 @@
       },
       "image": "/images/recipes/dreamy-gardens-bounty-feast.webp",
       "power": 120,
+      "baseSellPrice": 50,
       "effect": {
         "effectId": "quick-tilling",
         "level": 2
@@ -3506,6 +3586,7 @@
       },
       "image": "/images/recipes/dreamy-shellfish-seafood-platter.webp",
       "power": 170,
+      "baseSellPrice": 50,
       "effect": {
         "effectId": "lightfoot",
         "level": 3
@@ -3546,6 +3627,7 @@
       },
       "image": "/images/recipes/dreamy-fish-trio.webp",
       "power": 130,
+      "baseSellPrice": 50,
       "effect": {
         "effectId": "anglers-strength",
         "level": 3
@@ -3580,6 +3662,7 @@
       },
       "image": "/images/recipes/kabuto-rice-bun.webp",
       "power": 80,
+      "baseSellPrice": 20,
       "effect": {
         "effectId": "mighty-strike",
         "level": 1
@@ -3608,6 +3691,7 @@
       },
       "image": "/images/recipes/bbq-meatshrooms.webp",
       "power": 90,
+      "baseSellPrice": 20,
       "effect": {
         "effectId": "mighty-strike",
         "level": 2
@@ -3636,6 +3720,7 @@
       },
       "image": "/images/recipes/caterpillar-fungus-herbal-remedy.webp",
       "power": 80,
+      "baseSellPrice": 20,
       "effect": {
         "effectId": "power-spread",
         "level": 1
@@ -3670,6 +3755,7 @@
       },
       "image": "/images/recipes/glistening-fruit-pie.webp",
       "power": 110,
+      "baseSellPrice": 20,
       "effect": {
         "effectId": "mighty-strike",
         "level": 2
@@ -3704,6 +3790,7 @@
       },
       "image": "/images/recipes/rare-assorted-claypot-stew.webp",
       "power": 70,
+      "baseSellPrice": 20,
       "effect": {
         "effectId": "anglers-strength",
         "level": 1
@@ -3732,6 +3819,7 @@
       },
       "image": "/images/recipes/homestyle-assorted-claypot-stew.webp",
       "power": 45,
+      "baseSellPrice": 10,
       "effect": null,
       "ingredients": [
         {
@@ -3751,6 +3839,7 @@
       },
       "image": "/images/recipes/dreamy-claypot-medley.webp",
       "power": 110,
+      "baseSellPrice": 50,
       "effect": {
         "effectId": "lightfoot",
         "level": 2
@@ -3779,6 +3868,7 @@
       },
       "image": "/images/recipes/waffle-fruit-tea.webp",
       "power": 35,
+      "baseSellPrice": 10,
       "effect": null,
       "ingredients": [
         {
@@ -3810,6 +3900,7 @@
       },
       "image": "/images/recipes/spring-revel-dumplings.webp",
       "power": 60,
+      "baseSellPrice": 10,
       "effect": null,
       "ingredients": [
         {
@@ -3835,6 +3926,7 @@
       },
       "image": "/images/recipes/spring-revel-tangyuan.webp",
       "power": 50,
+      "baseSellPrice": 10,
       "effect": null,
       "ingredients": [
         {
@@ -3854,6 +3946,7 @@
       },
       "image": "/images/recipes/baa-rilliant-cake.webp",
       "power": 50,
+      "baseSellPrice": 10,
       "effect": null,
       "ingredients": [
         {
@@ -3879,6 +3972,7 @@
       },
       "image": "/images/recipes/net-fortune-braised-fish.webp",
       "power": 60,
+      "baseSellPrice": 10,
       "effect": null,
       "ingredients": [
         {
@@ -3904,6 +3998,7 @@
       },
       "image": "/images/recipes/di-san-xian.webp",
       "power": 80,
+      "baseSellPrice": 20,
       "effect": {
         "effectId": "power-spread",
         "level": 1
@@ -3938,6 +4033,7 @@
       },
       "image": "/images/recipes/dreamy-golden-fried-rice.webp",
       "power": 150,
+      "baseSellPrice": 50,
       "effect": {
         "effectId": "quick-tilling",
         "level": 3
@@ -3978,6 +4074,7 @@
       },
       "image": "/images/recipes/citrus-peach-bun.webp",
       "power": 80,
+      "baseSellPrice": 20,
       "effect": {
         "effectId": "power-spread",
         "level": 1
@@ -4006,6 +4103,7 @@
       },
       "image": "/images/recipes/pandan-peach-bun.webp",
       "power": 80,
+      "baseSellPrice": 20,
       "effect": {
         "effectId": "quick-tilling",
         "level": 1
@@ -4034,6 +4132,7 @@
       },
       "image": "/images/recipes/blueberry-peach-bun.webp",
       "power": 80,
+      "baseSellPrice": 20,
       "effect": {
         "effectId": "power-spread",
         "level": 1
@@ -4062,6 +4161,7 @@
       },
       "image": "/images/recipes/tidal-wave-yogurt.webp",
       "power": 90,
+      "baseSellPrice": 20,
       "effect": {
         "effectId": "quick-tilling",
         "level": 2
@@ -4090,6 +4190,7 @@
       },
       "image": "/images/recipes/dreamy-passionfruit-splash.webp",
       "power": 110,
+      "baseSellPrice": 50,
       "effect": {
         "effectId": "power-spread",
         "level": 2
@@ -4130,6 +4231,7 @@
       },
       "image": "/images/recipes/dreamy-miracle-garlic-lobster.webp",
       "power": 140,
+      "baseSellPrice": 50,
       "effect": {
         "effectId": "lightfoot",
         "level": 3
@@ -4170,6 +4272,7 @@
       },
       "image": "/images/recipes/cloudlet-cookies.webp",
       "power": 70,
+      "baseSellPrice": 20,
       "effect": null,
       "ingredients": [
         {
@@ -4195,6 +4298,7 @@
       },
       "image": "/images/recipes/fruit-fiesta-donut.webp",
       "power": 80,
+      "baseSellPrice": 20,
       "effect": null,
       "ingredients": [
         {
@@ -4220,6 +4324,7 @@
       },
       "image": "/images/recipes/crimson-tassel-peach-bun.webp",
       "power": 80,
+      "baseSellPrice": 20,
       "effect": {
         "effectId": "power-spread",
         "level": 1
@@ -4248,6 +4353,7 @@
       },
       "image": "/images/recipes/dreamy-strawberry-shortcake.webp",
       "power": 130,
+      "baseSellPrice": 50,
       "effect": {
         "effectId": "mighty-strike",
         "level": 3
@@ -4282,6 +4388,7 @@
       },
       "image": "/images/recipes/dreamy-stargazy-blueberry-pie.webp",
       "power": 170,
+      "baseSellPrice": 50,
       "effect": {
         "effectId": "mighty-strike",
         "level": 3
@@ -4322,6 +4429,7 @@
       },
       "image": "/images/recipes/strawberry-mousse-cake.webp",
       "power": 80,
+      "baseSellPrice": 20,
       "effect": null,
       "ingredients": [
         {
@@ -4359,6 +4467,7 @@
       },
       "image": "/images/recipes/sunny-pineapple-cake.webp",
       "power": 80,
+      "baseSellPrice": 20,
       "effect": null,
       "ingredients": [
         {
@@ -4396,6 +4505,7 @@
       },
       "image": "/images/recipes/golden-wheat-cake.webp",
       "power": 80,
+      "baseSellPrice": 20,
       "effect": null,
       "ingredients": [
         {
@@ -4427,6 +4537,7 @@
       },
       "image": "/images/recipes/gingerbread-cookie.webp",
       "power": 70,
+      "baseSellPrice": 10,
       "effect": null,
       "ingredients": [
         {
@@ -4458,6 +4569,7 @@
       },
       "image": "/images/recipes/dreamy-tomato-noodle-soup.webp",
       "power": 150,
+      "baseSellPrice": 50,
       "effect": {
         "effectId": "quick-tilling",
         "level": 3
@@ -4498,6 +4610,7 @@
       },
       "image": "/images/recipes/homestyle-blend.webp",
       "power": 40,
+      "baseSellPrice": 10,
       "effect": null,
       "ingredients": [
         {
@@ -4517,6 +4630,7 @@
       },
       "image": "/images/recipes/rare-blend.webp",
       "power": 60,
+      "baseSellPrice": 20,
       "effect": {
         "effectId": "mighty-strike",
         "level": 1
@@ -4545,6 +4659,7 @@
       },
       "image": "/images/recipes/dreamy-blend.webp",
       "power": 100,
+      "baseSellPrice": 50,
       "effect": {
         "effectId": "power-spread",
         "level": 2
@@ -4573,6 +4688,7 @@
       },
       "image": "/images/recipes/homestyle-mixed-grill.webp",
       "power": 45,
+      "baseSellPrice": 10,
       "effect": null,
       "ingredients": [
         {
@@ -4592,6 +4708,7 @@
       },
       "image": "/images/recipes/rare-mixed-grill.webp",
       "power": 70,
+      "baseSellPrice": 20,
       "effect": {
         "effectId": "anglers-strength",
         "level": 1
@@ -4620,6 +4737,7 @@
       },
       "image": "/images/recipes/dreamy-mixed-grill.webp",
       "power": 110,
+      "baseSellPrice": 50,
       "effect": {
         "effectId": "quick-tilling",
         "level": 2
@@ -4653,6 +4771,7 @@
       },
       "image": "/images/recipes/pineapple-risotto.webp",
       "power": 60,
+      "baseSellPrice": 20,
       "effect": {
         "effectId": "quick-tilling",
         "level": 1
@@ -4686,6 +4805,7 @@
       },
       "image": "/images/recipes/golden-jade-salad.webp",
       "power": 80,
+      "baseSellPrice": 20,
       "effect": {
         "effectId": "power-spread",
         "level": 1
@@ -4725,6 +4845,7 @@
       },
       "image": "/images/recipes/pitaya-berry-bowl.webp",
       "power": 50,
+      "baseSellPrice": 10,
       "effect": {
         "effectId": "spreading-joy",
         "level": 1
@@ -4764,6 +4885,7 @@
       },
       "image": "/images/recipes/dreamy-urchin-jungle-feast.webp",
       "power": 150,
+      "baseSellPrice": 50,
       "effect": {
         "effectId": "lightfoot",
         "level": 2
@@ -4809,6 +4931,7 @@
       },
       "image": "/images/recipes/dreamy-carrot-borscht.webp",
       "power": 170,
+      "baseSellPrice": 50,
       "effect": {
         "effectId": "quick-tilling",
         "level": 3
@@ -4854,6 +4977,7 @@
       },
       "image": "/images/recipes/dreamy-eggplant-meatball-feast.webp",
       "power": 170,
+      "baseSellPrice": 50,
       "effect": {
         "effectId": "mighty-strike",
         "level": 3
@@ -4899,6 +5023,7 @@
       },
       "image": "/images/recipes/dreamy-cabbage-spring-rolls.webp",
       "power": 160,
+      "baseSellPrice": 50,
       "effect": {
         "effectId": "anglers-strength",
         "level": 3
@@ -4938,6 +5063,7 @@
       },
       "image": "/images/recipes/dreamy-volcano-seafood-rice.webp",
       "power": 190,
+      "baseSellPrice": 50,
       "effect": {
         "effectId": "power-spread",
         "level": 3
@@ -4983,6 +5109,7 @@
       },
       "image": "/images/recipes/dreamy-all-in-one-taco.webp",
       "power": 180,
+      "baseSellPrice": 50,
       "effect": {
         "effectId": "lightfoot",
         "level": 3
@@ -5028,6 +5155,7 @@
       },
       "image": "/images/recipes/dreamy-light-salad.webp",
       "power": 180,
+      "baseSellPrice": 50,
       "effect": {
         "effectId": "power-spread",
         "level": 3
@@ -5073,6 +5201,7 @@
       },
       "image": "/images/recipes/dreamy-chili-garlic-crab-pot.webp",
       "power": 190,
+      "baseSellPrice": 50,
       "effect": {
         "effectId": "lightfoot",
         "level": 3
@@ -5118,6 +5247,7 @@
       },
       "image": "/images/recipes/chakalaka-clam-chowder.webp",
       "power": 80,
+      "baseSellPrice": 20,
       "effect": {
         "effectId": "quick-tilling",
         "level": 1
@@ -5157,6 +5287,7 @@
       },
       "image": "/images/recipes/steamed-eggs-with-meat-patty.webp",
       "power": 35,
+      "baseSellPrice": 10,
       "effect": null,
       "ingredients": [
         {
@@ -5187,6 +5318,7 @@
       },
       "image": "/images/recipes/spicy-salsa-wrap.webp",
       "power": 70,
+      "baseSellPrice": 20,
       "effect": {
         "effectId": "power-spread",
         "level": 1
@@ -5226,6 +5358,7 @@
       },
       "image": "/images/recipes/mount-veggie-mash.webp",
       "power": 60,
+      "baseSellPrice": 20,
       "effect": null,
       "ingredients": [
         {
@@ -5256,6 +5389,7 @@
       },
       "image": "/images/recipes/foragers-salad.webp",
       "power": 35,
+      "baseSellPrice": 10,
       "effect": null,
       "ingredients": [
         {
@@ -5286,6 +5420,7 @@
       },
       "image": "/images/recipes/mille-feuille-cabbage-pot.webp",
       "power": 60,
+      "baseSellPrice": 20,
       "effect": {
         "effectId": "quick-tilling",
         "level": 1
@@ -5325,6 +5460,7 @@
       },
       "image": "/images/recipes/fruity-seafood-laksa.webp",
       "power": 45,
+      "baseSellPrice": 10,
       "effect": null,
       "ingredients": [
         {
@@ -5355,6 +5491,7 @@
       },
       "image": "/images/recipes/hexian-fruit-blend.webp",
       "power": 40,
+      "baseSellPrice": 10,
       "effect": null,
       "ingredients": [
         {
@@ -5391,6 +5528,7 @@
       },
       "image": "/images/recipes/floral-fruit-claypot-milk.webp",
       "power": 35,
+      "baseSellPrice": 10,
       "effect": null,
       "ingredients": [
         {
@@ -5421,6 +5559,7 @@
       },
       "image": "/images/recipes/dragon-fruit-and-mango-yogurt.webp",
       "power": 60,
+      "baseSellPrice": 20,
       "effect": {
         "effectId": "power-spread",
         "level": 1
@@ -5460,6 +5599,7 @@
       },
       "image": "/images/recipes/pinecarrot-blaze.webp",
       "power": 35,
+      "baseSellPrice": 10,
       "effect": null,
       "ingredients": [
         {
@@ -5490,6 +5630,7 @@
       },
       "image": "/images/recipes/berry-bloom-milk.webp",
       "power": 60,
+      "baseSellPrice": 20,
       "effect": {
         "effectId": "spreading-joy",
         "level": 1
@@ -5529,6 +5670,7 @@
       },
       "image": "/images/recipes/dreamy-melonberry-juice.webp",
       "power": 170,
+      "baseSellPrice": 50,
       "effect": {
         "effectId": "quick-tilling",
         "level": 2
@@ -5574,6 +5716,7 @@
       },
       "image": "/images/recipes/orchard-party-no-1.webp",
       "power": 60,
+      "baseSellPrice": 10,
       "effect": null,
       "ingredients": [
         {
@@ -5616,6 +5759,7 @@
       },
       "image": "/images/recipes/tomato-potato-cakes.webp",
       "power": 35,
+      "baseSellPrice": 10,
       "effect": null,
       "ingredients": [
         {
@@ -5646,6 +5790,7 @@
       },
       "image": "/images/recipes/fruity-popcorn.webp",
       "power": 50,
+      "baseSellPrice": 10,
       "effect": null,
       "ingredients": [
         {
@@ -5682,6 +5827,7 @@
       },
       "image": "/images/recipes/blueberry-souffle.webp",
       "power": 70,
+      "baseSellPrice": 20,
       "effect": {
         "effectId": "quick-tilling",
         "level": 1
@@ -5721,6 +5867,7 @@
       },
       "image": "/images/recipes/dreamy-cottage-pie.webp",
       "power": 180,
+      "baseSellPrice": 50,
       "effect": {
         "effectId": "power-spread",
         "level": 3
@@ -5766,6 +5913,7 @@
       },
       "image": "/images/recipes/dreamy-pineapple-lava-tart.webp",
       "power": 180,
+      "baseSellPrice": 50,
       "effect": {
         "effectId": "power-spread",
         "level": 3
@@ -5811,6 +5959,7 @@
       },
       "image": "/images/recipes/dreamy-dragon-lava-cake.webp",
       "power": 180,
+      "baseSellPrice": 50,
       "effect": {
         "effectId": "power-spread",
         "level": 3
@@ -5856,6 +6005,7 @@
       },
       "image": "/images/recipes/dreamy-wheatstack-burger.webp",
       "power": 170,
+      "baseSellPrice": 50,
       "effect": {
         "effectId": "power-spread",
         "level": 3
@@ -5901,6 +6051,7 @@
       },
       "image": "/images/recipes/dreamy-minced-garlic-seafood-platter.webp",
       "power": 170,
+      "baseSellPrice": 50,
       "effect": {
         "effectId": "lightfoot",
         "level": 3
@@ -5946,6 +6097,7 @@
       },
       "image": "/images/recipes/crispy-stuffed-eggplant.webp",
       "power": 45,
+      "baseSellPrice": 10,
       "effect": null,
       "ingredients": [
         {
@@ -5982,6 +6134,7 @@
       },
       "image": "/images/recipes/celebration-cake.webp",
       "power": 50,
+      "baseSellPrice": 10,
       "effect": null,
       "ingredients": [
         {
